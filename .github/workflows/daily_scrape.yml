@@ -1,0 +1,36 @@
+name: Daily Sport Data Internship Scraper
+
+on:
+  schedule:
+    # Runs every day at 07:00 UTC (08:00 CET / 02:00 EST)
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+    # Allows you to trigger the script manually anytime
+
+jobs:
+  run-scraper:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install python-jobspy pandas openpyxl requests
+
+      - name: Run the scraper script
+        run: python scraper_stages.py
+
+      - name: Upload Excel results as an artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: internship-offers-${{ github.run_number }}
+          path: stages_sport_data_*.xlsx
+          if-no-files-found: ignore
