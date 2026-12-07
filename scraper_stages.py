@@ -1,110 +1,310 @@
+"""
+Scraper quotidien d'offres de stage data (data science / ML / data engineering).
+
+Chaque exécution :
+  1. interroge LinkedIn, Indeed et Google Jobs (via python-jobspy) + quelques ATS directs ;
+  2. ne garde que les stages data (filtre par mots entiers, pas par sous-chaînes) ;
+  3. signale les offres qui demandent un allemand courant et les secteurs prioritaires
+     (sport, outdoor, horlogerie) ;
+  4. compare avec l'historique pour marquer les nouvelles offres ;
+  5. écrit data/offres_AAAA-MM-JJ.xlsx, data/latest.xlsx et met à jour data/historique.csv.
+"""
+
+import re
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
 import pandas as pd
 import requests
 from jobspy import scrape_jobs
-from datetime import datetime
 
-# --- 1. PARAMÈTRES DE RECHERCHE ---
-SEARCH_TERMS = [
-    '"Data Scientist" OR "Data Engineer" sport',
-    '"Data Science" OR "Data Engineering" outdoor',
-    '"Data" internship running OR ski OR cycling',
-    'Stage Data Sport'
+# ---------------------------------------------------------------------------
+# 1. PARAMÈTRES DE RECHERCHE
+# ---------------------------------------------------------------------------
+
+# Requêtes larges : en Suisse et autour de Genève / Annecy, je veux TOUS les stages data,
+# le tri par secteur se fait ensuite (colonne "secteur_prioritaire").
+TERMES_GENERAUX = [
+    "data science intern",
+    "data engineer intern",
+    "machine learning intern",
+    "stage data scientist",
+    "stage data engineer",
+    "Praktikum Data Science",
 ]
 
-LOCATIONS = ["Switzerland", "France", "United States", "Canada"]
+# Requêtes ciblées sport / outdoor : utilisées partout, et seules aux USA / Canada.
+TERMES_SPORT = [
+    "data intern sports",
+    "data science intern outdoor",
+    "machine learning intern sports",
+]
 
-# Entreprises utilisant Greenhouse ou Lever (identifiants d'URL à vérifier/compléter)
+# (lieu, pays pour Indeed, termes à utiliser)
+RECHERCHES = [
+    ("Switzerland", "switzerland", TERMES_GENERAUX + TERMES_SPORT),
+    ("Geneva, Switzerland", "switzerland", TERMES_GENERAUX),
+    ("Lausanne, Switzerland", "switzerland", TERMES_GENERAUX),
+    ("Annecy, France", "france", TERMES_GENERAUX + TERMES_SPORT),
+    ("Chambéry, France", "france", TERMES_GENERAUX),
+    ("United States", "usa", TERMES_SPORT),
+    ("Canada", "canada", TERMES_SPORT),
+]
+
+SITES = ["linkedin", "indeed", "google"]
+RESULTATS_PAR_REQUETE = 30
+HEURES_MAX = 72          # offres publiées ces 3 derniers jours (les doublons sont gérés par l'historique)
+PAUSE_ENTRE_REQUETES = 3  # secondes, pour limiter les blocages LinkedIn / Indeed
+
+# ATS directs. Les identifiants sont à vérifier : le log indique ceux qui répondent 404.
 ATS_TARGETS = {
     "greenhouse": ["strava", "whoop", "zwift", "peloton", "alltrails", "komoot"],
-    "lever": ["arcteryx", "blackdiamond"]
+    "lever": ["arcteryx", "blackdiamond"],
 }
 
-KEYWORDS_ROLE = ["data", "machine learning", "ml", "ai", "analytics", "bi"]
-KEYWORDS_INTERN = ["intern", "internship", "stage", "stagiaire", "praktikum", "student"]
+# ---------------------------------------------------------------------------
+# 2. FILTRES (expressions régulières sur mots entiers)
+# ---------------------------------------------------------------------------
 
-def scrape_job_boards():
-    all_jobs = []
-    for loc in LOCATIONS:
-        for term in SEARCH_TERMS:
-            print(f"Recherche : {term} | Lieu : {loc}...")
+RE_STAGE = re.compile(
+    r"\b(intern|interns|internship|stage|stagiaire|praktikum|praktikant(?:in)?|"
+    r"trainee|werkstudent(?:in)?|alternance|apprenti)\b",
+    re.IGNORECASE,
+)
+RE_DATA = re.compile(
+    r"\b(data|donn[ée]es|machine learning|deep learning|ml|ai|ia|"
+    r"computer vision|vision par ordinateur|analytics|mlops|nlp|llm)\b",
+    re.IGNORECASE,
+)
+# Exclut les postes qui ne sont pas des stages au sens recherché
+RE_EXCLU = re.compile(r"\b(senior|lead|principal|head of|director|manager)\b", re.IGNORECASE)
+
+RE_ALLEMAND = re.compile(
+    r"(flie(?:ss|ß)end(?:e|es)?\s+deutsch|deutsch\w*\s+(?:flie(?:ss|ß)end|verhandlungssicher|"
+    r"sehr gut|muttersprach)|(?:sehr gute|ausgezeichnete|fliessende|fließende)\s+deutschkenntnisse|verhandlungssicher\w*\s+deutsch|"
+    r"fluent\s+(?:in\s+)?german|german\s+(?:is\s+)?(?:required|mandatory|a must)|"
+    r"(?:native|business)[- ]level\s+german|allemand\s+(?:courant|indispensable|exig[ée]))",
+    re.IGNORECASE,
+)
+
+RE_SECTEUR = re.compile(
+    r"\b(sports?|outdoor|running|trail|ski|cycling|bike|v[ée]lo|fitness|athlet\w*|"
+    r"football|soccer|tennis|olympi\w*|f[ée]d[ée]ration|"
+    r"watch(?:es|making)?|horlog\w*|uhren)\b",
+    re.IGNORECASE,
+)
+ENTREPRISES_PRIORITAIRES = [
+    # Sport / outdoor
+    "salomon", "amer sports", "on running", "scott sports", "mammut", "decathlon",
+    "rossignol", "dynastar", "millet", "arc'teryx", "arcteryx", "atomic", "wilson",
+    "suunto", "garmin", "polar", "strava", "komoot", "zwift", "whoop",
+    "uefa", "fifa", "ioc", "international olympic committee", "comité international olympique",
+    "swiss timing", "swiss olympic",
+    # Horlogerie
+    "swatch", "omega", "longines", "tissot", "rolex", "tudor", "richemont", "cartier",
+    "iwc", "jaeger-lecoultre", "patek philippe", "audemars piguet", "tag heuer", "breitling",
+    "hublot", "vacheron constantin",
+]
+
+RE_ENTREPRISES = re.compile(
+    r"\b(" + "|".join(re.escape(n) for n in ENTREPRISES_PRIORITAIRES) + r")\b", re.IGNORECASE
+)
+
+# ---------------------------------------------------------------------------
+# 3. FICHIERS
+# ---------------------------------------------------------------------------
+
+DOSSIER = Path("data")
+HISTORIQUE = DOSSIER / "historique.csv"
+
+COLONNES = [
+    "nouveau", "secteur_prioritaire", "allemand_requis", "title", "company", "location",
+    "date_posted", "site", "job_url", "recherche", "description",
+]
+
+
+def log(msg: str) -> None:
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+# ---------------------------------------------------------------------------
+# 4. COLLECTE
+# ---------------------------------------------------------------------------
+
+def scrape_job_boards() -> pd.DataFrame:
+    resultats = []
+    for lieu, pays, termes in RECHERCHES:
+        for terme in termes:
+            log(f"Recherche : {terme} | {lieu}")
             try:
                 jobs = scrape_jobs(
-                    site_name=["linkedin", "indeed", "google"],
-                    search_term=term,
-                    location=loc,
-                    results_wanted=25,
-                    hours_old=72,  # Offres publiées ces 3 derniers jours
-                    job_type="internship",
-                    country_indeed=loc
+                    site_name=SITES,
+                    search_term=terme,
+                    location=lieu,
+                    country_indeed=pays,
+                    results_wanted=RESULTATS_PAR_REQUETE,
+                    hours_old=HEURES_MAX,
+                    linkedin_fetch_description=True,  # nécessaire pour détecter l'allemand requis
+                    verbose=0,
                 )
                 if not jobs.empty:
-                    jobs["source_zone"] = loc
-                    all_jobs.append(jobs)
-            except Exception as e:
-                print(f"Erreur sur {term} ({loc}) : {e}")
-    
-    if not all_jobs:
+                    jobs["recherche"] = f"{terme} | {lieu}"
+                    resultats.append(jobs)
+                    log(f"  -> {len(jobs)} résultats bruts")
+            except Exception as e:  # une requête qui échoue ne doit pas tout arrêter
+                log(f"  -> ERREUR : {e}")
+            time.sleep(PAUSE_ENTRE_REQUETES)
+
+    if not resultats:
         return pd.DataFrame()
-    
-    df = pd.concat(all_jobs, ignore_index=True)
-    # Sélection et nettoyage des colonnes utiles
-    cols = [c for c in ["title", "company", "location", "job_url", "date_posted", "site"] if c in df.columns]
-    return df[cols]
+    return pd.concat(resultats, ignore_index=True)
 
-def scrape_ats_apis():
-    ats_jobs = []
-    
-    # Interrogation API Greenhouse
+
+def scrape_ats_apis() -> pd.DataFrame:
+    offres = []
+
     for company in ATS_TARGETS["greenhouse"]:
-        url = f"https://boards-api.greenhouse.io/v1/boards/{company}/jobs"
+        url = f"https://boards-api.greenhouse.io/v1/boards/{company}/jobs?content=true"
         try:
-            res = requests.get(url, timeout=10)
-            if res.status_code == 200:
-                for job in res.json().get("jobs", []):
-                    title = job.get("title", "").lower()
-                    if any(k in title for k in KEYWORDS_ROLE) and any(i in title for i in KEYWORDS_INTERN):
-                        ats_jobs.append({
-                            "title": job.get("title"),
-                            "company": company.capitalize(),
-                            "location": job.get("location", {}).get("name", "N/A"),
-                            "job_url": job.get("absolute_url"),
-                            "date_posted": datetime.today().strftime('%Y-%m-%d'),
-                            "site": "Direct ATS (Greenhouse)"
-                        })
-        except Exception:
-            pass
+            res = requests.get(url, timeout=15)
+            if res.status_code != 200:
+                log(f"Greenhouse '{company}' : HTTP {res.status_code} (identifiant à vérifier)")
+                continue
+            for job in res.json().get("jobs", []):
+                offres.append({
+                    "title": job.get("title"),
+                    "company": company.capitalize(),
+                    "location": (job.get("location") or {}).get("name", ""),
+                    "job_url": job.get("absolute_url"),
+                    "date_posted": (job.get("updated_at") or "")[:10],
+                    "site": "ATS Greenhouse",
+                    "description": job.get("content", ""),
+                    "recherche": "ATS direct",
+                })
+        except Exception as e:
+            log(f"Greenhouse '{company}' : ERREUR {e}")
 
-    # Interrogation API Lever
     for company in ATS_TARGETS["lever"]:
         url = f"https://api.lever.co/v0/postings/{company}?mode=json"
         try:
-            res = requests.get(url, timeout=10)
-            if res.status_code == 200:
-                for job in res.json():
-                    title = job.get("text", "").lower()
-                    if any(k in title for k in KEYWORDS_ROLE) and any(i in title for i in KEYWORDS_INTERN):
-                        ats_jobs.append({
-                            "title": job.get("text"),
-                            "company": company.capitalize(),
-                            "location": job.get("categories", {}).get("location", "N/A"),
-                            "job_url": job.get("hostedUrl"),
-                            "date_posted": datetime.today().strftime('%Y-%m-%d'),
-                            "site": "Direct ATS (Lever)"
-                        })
-        except Exception:
-            pass
+            res = requests.get(url, timeout=15)
+            if res.status_code != 200:
+                log(f"Lever '{company}' : HTTP {res.status_code} (identifiant à vérifier)")
+                continue
+            for job in res.json():
+                created = job.get("createdAt")
+                offres.append({
+                    "title": job.get("text"),
+                    "company": company.capitalize(),
+                    "location": (job.get("categories") or {}).get("location", ""),
+                    "job_url": job.get("hostedUrl"),
+                    "date_posted": (
+                        datetime.fromtimestamp(created / 1000, tz=timezone.utc).strftime("%Y-%m-%d")
+                        if created else ""
+                    ),
+                    "site": "ATS Lever",
+                    "description": job.get("descriptionPlain", ""),
+                    "recherche": "ATS direct",
+                })
+        except Exception as e:
+            log(f"Lever '{company}' : ERREUR {e}")
 
-    return pd.DataFrame(ats_jobs)
+    return pd.DataFrame(offres)
+
+
+# ---------------------------------------------------------------------------
+# 5. FILTRAGE ET ENRICHISSEMENT
+# ---------------------------------------------------------------------------
+
+def _txt(x) -> str:
+    return "" if pd.isna(x) else str(x)
+
+
+def est_stage_data(row) -> bool:
+    titre = _txt(row.get("title"))
+    if not RE_DATA.search(titre) or RE_EXCLU.search(titre):
+        return False
+    type_poste = _txt(row.get("job_type")).lower()
+    return bool(RE_STAGE.search(titre)) or "internship" in type_poste
+
+
+def secteur_prioritaire(row) -> bool:
+    entreprise = _txt(row.get("company")).lower().strip()
+    if entreprise in ("on", "on ag", "on holding", "on holding ag"):
+        return True
+    if RE_ENTREPRISES.search(entreprise):
+        return True
+    return bool(RE_SECTEUR.search(f"{_txt(row.get('title'))} {entreprise}"))
+
+
+def filtrer_et_enrichir(df: pd.DataFrame) -> pd.DataFrame:
+    if df.empty:
+        return df
+    for col in COLONNES + ["job_type"]:
+        if col not in df.columns:
+            df[col] = ""
+
+    df = df[df["job_url"].notna() & (df["job_url"].astype(str) != "")]
+    df = df[df.apply(est_stage_data, axis=1)].copy()
+
+    # Doublons : même URL, ou même (titre, entreprise) trouvé sur deux sites
+    df["_cle"] = (df["title"].map(_txt).str.lower().str.strip() + "|"
+                  + df["company"].map(_txt).str.lower().str.strip())
+    df = df.drop_duplicates(subset=["job_url"]).drop_duplicates(subset=["_cle"])
+
+    df["secteur_prioritaire"] = df.apply(secteur_prioritaire, axis=1)
+    df["allemand_requis"] = df["description"].map(lambda d: bool(RE_ALLEMAND.search(_txt(d))))
+    df["description"] = df["description"].map(lambda d: _txt(d)[:2000])  # Excel reste lisible
+    df["date_posted"] = df["date_posted"].map(_txt).str[:10]
+    return df
+
+
+def marquer_nouveautes(df: pd.DataFrame) -> pd.DataFrame:
+    aujourd_hui = datetime.now().strftime("%Y-%m-%d")
+    if HISTORIQUE.exists():
+        hist = pd.read_csv(HISTORIQUE)
+    else:
+        hist = pd.DataFrame(columns=["_cle", "job_url", "premiere_vue"])
+
+    deja_vues = set(hist["_cle"].astype(str))
+    df["nouveau"] = ~df["_cle"].isin(deja_vues)
+
+    nouvelles = df.loc[df["nouveau"], ["_cle", "job_url"]].assign(premiere_vue=aujourd_hui)
+    hist = pd.concat([hist, nouvelles], ignore_index=True)
+    hist.to_csv(HISTORIQUE, index=False)
+    return df
+
+
+# ---------------------------------------------------------------------------
+# 6. PROGRAMME PRINCIPAL
+# ---------------------------------------------------------------------------
+
+def main() -> None:
+    DOSSIER.mkdir(exist_ok=True)
+
+    brut = pd.concat([scrape_ats_apis(), scrape_job_boards()], ignore_index=True)
+    log(f"Total brut : {len(brut)} offres")
+
+    df = filtrer_et_enrichir(brut)
+    log(f"Après filtre stage + data et doublons : {len(df)} offres")
+
+    if df.empty:
+        df = pd.DataFrame(columns=COLONNES)
+    else:
+        df = marquer_nouveautes(df)
+        df = df.sort_values(
+            ["nouveau", "secteur_prioritaire", "allemand_requis", "date_posted"],
+            ascending=[False, False, True, False],
+        )
+        df = df[COLONNES]
+
+    date = datetime.now().strftime("%Y-%m-%d")
+    for chemin in (DOSSIER / f"offres_{date}.xlsx", DOSSIER / "latest.xlsx"):
+        df.to_excel(chemin, index=False)
+    n_new = int(df["nouveau"].sum()) if len(df) else 0
+    log(f"Terminé : {len(df)} offres dont {n_new} nouvelles -> data/offres_{date}.xlsx")
+
 
 if __name__ == "__main__":
-    df_boards = scrape_job_boards()
-    df_ats = scrape_ats_apis()
-    
-    final_df = pd.concat([df_ats, df_boards], ignore_index=True)
-    if not final_df.empty:
-        final_df.drop_duplicates(subset=["job_url"], inplace=True)
-        filename = f"stages_sport_data_{datetime.today().strftime('%Y%m%d')}.xlsx"
-        final_df.to_excel(filename, index=False)
-        print(f"Terminé : {len(final_df)} offres uniques sauvegardées dans {filename}.")
-    else:
-        print("Aucune nouvelle offre trouvée sur cette exécution.")
+    main()
