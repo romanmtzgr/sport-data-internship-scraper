@@ -75,7 +75,9 @@ RE_DATA = re.compile(
     re.IGNORECASE,
 )
 # Exclut les postes qui ne sont pas des stages au sens recherché
-RE_EXCLU = re.compile(r"\b(senior|lead|principal|head of|director|manager)\b", re.IGNORECASE)
+RE_EXCLU = re.compile(
+    r"\b(senior|lead|principal|head of|director|manager|data ?cent(?:er|re)s?)\b", re.IGNORECASE
+)
 # Stages réservés aux doctorants (on garde "MS/PhD", ouvert aux masters)
 RE_PHD_SEUL = re.compile(r"\bph\.?d\b", re.IGNORECASE)
 RE_MASTER = re.compile(r"\b(ms|msc|master'?s?|bs/ms)\s*/\s*ph\.?d\b|\bmaster", re.IGNORECASE)
