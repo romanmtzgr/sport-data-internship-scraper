@@ -341,6 +341,8 @@ def main() -> None:
     date = datetime.now().strftime("%Y-%m-%d")
     for chemin in (DOSSIER / f"offres_{date}.xlsx", DOSSIER / "latest.xlsx"):
         df.to_excel(chemin, index=False)
+    # Version texte, lisible directement dans un navigateur ou par Claude sans outil Excel
+    df.assign(date_fichier=date).to_csv(DOSSIER / "latest.csv", index=False)
     n_new = int(df["nouveau"].sum()) if len(df) else 0
     log(f"Terminé : {len(df)} offres dont {n_new} nouvelles -> data/offres_{date}.xlsx")
 
