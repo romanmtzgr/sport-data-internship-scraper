@@ -164,12 +164,15 @@ def scrape_job_boards() -> pd.DataFrame:
                     results_wanted=RESULTATS_PAR_REQUETE,
                     hours_old=HEURES_MAX,
                     linkedin_fetch_description=True,  # nécessaire pour détecter l'allemand requis
-                    verbose=0,
+                    verbose=1,  # affiche les erreurs de chaque site dans le journal GitHub
                 )
                 if not jobs.empty:
                     jobs["recherche"] = f"{terme} | {lieu}"
                     resultats.append(jobs)
-                    log(f"  -> {len(jobs)} résultats bruts")
+                    par_site = jobs["site"].value_counts().to_dict() if "site" in jobs else {}
+                    log(f"  -> {len(jobs)} résultats bruts {par_site}")
+                else:
+                    log("  -> 0 résultat")
             except Exception as e:  # une requête qui échoue ne doit pas tout arrêter
                 log(f"  -> ERREUR : {e}")
             time.sleep(PAUSE_ENTRE_REQUETES)
