@@ -2,7 +2,7 @@
 Scraper quotidien d'offres de stage data (data science / ML / data engineering).
 
 Chaque exécution :
-  1. interroge LinkedIn, Indeed et Google Jobs (via python-jobspy) + quelques ATS directs ;
+  1. interroge LinkedIn et Indeed (via python-jobspy) + des ATS directs si configurés ;
   2. ne garde que les stages data (filtre par mots entiers, pas par sous-chaînes) ;
   3. signale les offres qui demandent un allemand courant et les secteurs prioritaires
      (sport, outdoor, horlogerie) ;
@@ -23,44 +23,41 @@ from jobspy import scrape_jobs
 # 1. PARAMÈTRES DE RECHERCHE
 # ---------------------------------------------------------------------------
 
-# Requêtes larges : en Suisse et autour de Genève / Annecy, je veux TOUS les stages data,
-# le tri par secteur se fait ensuite (colonne "secteur_prioritaire").
-TERMES_GENERAUX = [
+# Moins de requêtes = moins de blocages LinkedIn (erreur 429).
+# "Switzerland" couvre tout le pays ; Genève / Lausanne ajoutent les offres locales.
+TERMES_SUISSE = [
     "data science intern",
     "data engineer intern",
     "machine learning intern",
     "stage data scientist",
-    "stage data engineer",
-    "Praktikum Data Science",
 ]
-
-# Requêtes ciblées sport / outdoor : utilisées partout, et seules aux USA / Canada.
-TERMES_SPORT = [
-    "data intern sports",
-    "data science intern outdoor",
-    "machine learning intern sports",
-]
+TERMES_LOCAUX = ["data intern", "stage data"]
+TERMES_SPORT = ["data intern sports", "data science intern outdoor"]
 
 # (lieu, pays pour Indeed, termes à utiliser)
 RECHERCHES = [
-    ("Switzerland", "switzerland", TERMES_GENERAUX + TERMES_SPORT),
-    ("Geneva, Switzerland", "switzerland", TERMES_GENERAUX),
-    ("Lausanne, Switzerland", "switzerland", TERMES_GENERAUX),
-    ("Annecy, France", "france", TERMES_GENERAUX + TERMES_SPORT),
-    ("Chambéry, France", "france", TERMES_GENERAUX),
+    ("Switzerland", "switzerland", TERMES_SUISSE + TERMES_SPORT),
+    ("Geneva, Switzerland", "switzerland", TERMES_LOCAUX),
+    ("Lausanne, Switzerland", "switzerland", TERMES_LOCAUX),
+    ("Annecy, France", "france", TERMES_LOCAUX + TERMES_SPORT),
+    ("Chambéry, France", "france", TERMES_LOCAUX),
     ("United States", "usa", TERMES_SPORT),
     ("Canada", "canada", TERMES_SPORT),
 ]
 
-SITES = ["linkedin", "indeed", "google"]
-RESULTATS_PAR_REQUETE = 30
-HEURES_MAX = 72          # offres publiées ces 3 derniers jours (les doublons sont gérés par l'historique)
-PAUSE_ENTRE_REQUETES = 3  # secondes, pour limiter les blocages LinkedIn / Indeed
+# Google Jobs ne renvoie rien depuis les serveurs GitHub : retiré.
+SITES = ["linkedin", "indeed"]
+RESULTATS_PAR_REQUETE = 25
+HEURES_MAX = 72           # offres publiées ces 3 derniers jours (les doublons sont gérés par l'historique)
+PAUSE_ENTRE_REQUETES = 12  # secondes : LinkedIn bloque (429) si on enchaîne trop vite
 
-# ATS directs. Les identifiants sont à vérifier : le log indique ceux qui répondent 404.
+# ATS directs (API publiques Greenhouse / Lever).
+# Les identifiants précédents répondaient tous 404 : liste vidée.
+# Pour ajouter une entreprise, prendre l'identifiant dans l'URL de sa page carrière
+# (boards.greenhouse.io/<identifiant> ou jobs.lever.co/<identifiant>).
 ATS_TARGETS = {
-    "greenhouse": ["strava", "whoop", "zwift", "peloton", "alltrails", "komoot"],
-    "lever": ["arcteryx", "blackdiamond"],
+    "greenhouse": [],
+    "lever": [],
 }
 
 # ---------------------------------------------------------------------------
@@ -163,7 +160,7 @@ def scrape_job_boards() -> pd.DataFrame:
                     country_indeed=pays,
                     results_wanted=RESULTATS_PAR_REQUETE,
                     hours_old=HEURES_MAX,
-                    linkedin_fetch_description=True,  # nécessaire pour détecter l'allemand requis
+                    fetch_description=False,  # récupérer chaque description déclenche le blocage LinkedIn
                     verbose=1,  # affiche les erreurs de chaque site dans le journal GitHub
                 )
                 if not jobs.empty:
