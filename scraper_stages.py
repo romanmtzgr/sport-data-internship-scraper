@@ -79,6 +79,21 @@ RE_DATA = re.compile(
 )
 # Exclut les postes qui ne sont pas des stages au sens recherché
 RE_EXCLU = re.compile(r"\b(senior|lead|principal|head of|director|manager)\b", re.IGNORECASE)
+# Stages réservés aux doctorants (on garde "MS/PhD", ouvert aux masters)
+RE_PHD_SEUL = re.compile(r"\bph\.?d\b", re.IGNORECASE)
+RE_MASTER = re.compile(r"\b(ms|msc|master'?s?|bs/ms)\s*/\s*ph\.?d\b|\bmaster", re.IGNORECASE)
+
+# Zones où l'on ne garde que le sport / l'outdoor
+RE_PAYS_SPORT_SEULEMENT = re.compile(
+    r"\b(usa|united states|canada|ontario|alberta|british columbia|qu[ée]bec)\b", re.IGNORECASE
+)
+
+# Suisse alémanique : l'allemand y est souvent attendu même si l'offre ne le dit pas
+RE_SUISSE_ALEMANIQUE = re.compile(
+    r"\b(z[uü]rich|basel|b[aâ]le|bern|berne|luzern|lucerne|zug|zoug|st\.? gallen|winterthur|"
+    r"aarau|baden|schaffhausen|olten|thun|chur|solothurn|kreuzlingen|schwyz)\b",
+    re.IGNORECASE,
+)
 
 RE_ALLEMAND = re.compile(
     r"(flie(?:ss|ß)end(?:e|es)?\s+deutsch|deutsch\w*\s+(?:flie(?:ss|ß)end|verhandlungssicher|"
@@ -89,8 +104,8 @@ RE_ALLEMAND = re.compile(
 )
 
 RE_SECTEUR = re.compile(
-    r"\b(sports?|outdoor|running|trail|ski|cycling|bike|v[ée]lo|fitness|athlet\w*|"
-    r"football|soccer|tennis|olympi\w*|f[ée]d[ée]ration|"
+    r"\b(sport\w*|outdoor|running|trail|ski|skiing|cycling|bike|bicycles?|v[ée]lo|fitness|athlet\w*|"
+    r"football|soccer|tennis|golf|hockey|basketball|baseball|olympi\w*|f[ée]d[ée]ration|fc|"
     r"watch(?:es|making)?|horlog\w*|uhren)\b",
     re.IGNORECASE,
 )
@@ -98,7 +113,10 @@ ENTREPRISES_PRIORITAIRES = [
     # Sport / outdoor
     "salomon", "amer sports", "on running", "scott sports", "mammut", "decathlon",
     "rossignol", "dynastar", "millet", "arc'teryx", "arcteryx", "atomic", "wilson",
-    "suunto", "garmin", "polar", "strava", "komoot", "zwift", "whoop",
+    "suunto", "garmin", "polar", "strava", "komoot", "zwift", "whoop", "peloton", "alltrails",
+    "nike", "adidas", "puma", "under armour", "lululemon", "patagonia", "the north face",
+    "columbia sportswear", "trek", "specialized", "shimano", "hoka", "deckers", "life time",
+    "black diamond", "vaude", "jack wolfskin", "ortovox", "dynafit", "la sportiva",
     "uefa", "fifa", "ioc", "international olympic committee", "comité international olympique",
     "swiss timing", "swiss olympic",
     # Horlogerie
@@ -225,6 +243,8 @@ def est_stage_data(row) -> bool:
     titre = _txt(row.get("title"))
     if not RE_DATA.search(titre) or RE_EXCLU.search(titre):
         return False
+    if RE_PHD_SEUL.search(titre) and not RE_MASTER.search(titre):
+        return False
     type_poste = _txt(row.get("job_type")).lower()
     return bool(RE_STAGE.search(titre)) or "internship" in type_poste
 
@@ -236,6 +256,16 @@ def secteur_prioritaire(row) -> bool:
     if RE_ENTREPRISES.search(entreprise):
         return True
     return bool(RE_SECTEUR.search(f"{_txt(row.get('title'))} {entreprise}"))
+
+
+def allemand_requis(row) -> str:
+    """'oui' si l'offre l'exige, 'probable' en Suisse alémanique, 'inconnu' sans description."""
+    description = _txt(row.get("description"))
+    if RE_ALLEMAND.search(description) or RE_ALLEMAND.search(_txt(row.get("title"))):
+        return "oui"
+    if RE_SUISSE_ALEMANIQUE.search(_txt(row.get("location"))):
+        return "probable"
+    return "non" if description.strip() else "inconnu"
 
 
 def filtrer_et_enrichir(df: pd.DataFrame) -> pd.DataFrame:
@@ -254,7 +284,12 @@ def filtrer_et_enrichir(df: pd.DataFrame) -> pd.DataFrame:
     df = df.drop_duplicates(subset=["job_url"]).drop_duplicates(subset=["_cle"])
 
     df["secteur_prioritaire"] = df.apply(secteur_prioritaire, axis=1)
-    df["allemand_requis"] = df["description"].map(lambda d: bool(RE_ALLEMAND.search(_txt(d))))
+
+    # USA / Canada : seulement si l'offre est dans le sport ou l'outdoor
+    hors_zone = df["location"].map(lambda l: bool(RE_PAYS_SPORT_SEULEMENT.search(_txt(l))))
+    df = df[~hors_zone | df["secteur_prioritaire"]].copy()
+
+    df["allemand_requis"] = df.apply(allemand_requis, axis=1)
     df["description"] = df["description"].map(lambda d: _txt(d)[:2000])  # Excel reste lisible
     df["date_posted"] = df["date_posted"].map(_txt).str[:10]
     return df
@@ -293,8 +328,10 @@ def main() -> None:
         df = pd.DataFrame(columns=COLONNES)
     else:
         df = marquer_nouveautes(df)
+        ordre_allemand = {"non": 0, "inconnu": 1, "probable": 2, "oui": 3}
+        df["_allemand"] = df["allemand_requis"].map(ordre_allemand)
         df = df.sort_values(
-            ["nouveau", "secteur_prioritaire", "allemand_requis", "date_posted"],
+            ["nouveau", "secteur_prioritaire", "_allemand", "date_posted"],
             ascending=[False, False, True, False],
         )
         df = df[COLONNES]
