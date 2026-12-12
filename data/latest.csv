@@ -1,5 +1,43 @@
 nouveau,secteur_prioritaire,allemand_requis,title,company,location,date_posted,site,job_url,recherche,description,date_fichier
-True,False,non,Intern Data S&R,dsm-firmenich,"Kaiseraugst, AG, Switzerland",2026-12-11,indeed,https://ch.indeed.com/viewjob?jk=dd51aa45bc5c09e0,data science intern | Switzerland,"**Position**: Intern Data S&R
+True,False,non,Stage 6 mois - Consolidation des données en circuits-courts,Chambre d'agriculture Auvergne-Rhône-Alpes,"Saint-Baldoph, ARA, France",2026-12-12,indeed,https://fr.indeed.com/viewjob?jk=2868a2bf3fe61277,"stage data | Annecy, France","Découvrez l'univers passionnant de l'agriculture avec la Chambre d’Agriculture Savoie Mont-Blanc!
+
+En tant qu'établissement public au service des agriculteurs des Savoie, nous façonnons l'avenir du monde agricole à travers notre projet stratégique 2025-2031. Rejoignez-nous pour accompagner cette transformation économique, sociétale et climatique !
+
+Avec une équipe de 126 collaborateurs répartis sur plusieurs sites, la Chambre d’Agriculture Savoie Mont-Blanc vous offre l'opportunité de participer activement à notre mission de valorisation des territoires et de dialogue avec la société.
+
+Au sein de l’équipe Filières Végétales, nous aurons plaisir d’accueillir :
+
+**Un(e) stagiaire sur la consolidation des données en circuits-courts**
+
+Avantages :
+
+* Tickets restaurants
+* Remboursement des transports à 75%
+
+Lors de ce stage, vous serez amené(e) à participer et contribuer à :
+
+* **Collecter, diagnostiquer et consolider des données circuits-courts**
+
+  + Identifier et recenser les sources de données internes et externes
+  + Réaliser un état des lieux et contribuer à la fiabilisation de la base de données interne
+  + Appuyer la consolidation du fichier Excel existant, en lien avec l’assistante.
+  + Collecter et enrichir les données sur plusieurs thématiques : données technico-économiques et de commercialisation des Points de Vente Collectifs (PVC), recensement des élevages avicoles en Savoie et Haute-Savoie.
+
+  2. **Structurer et alimenter l’outil NosCircuitsCourts**
+
+  + Identifier les données nécessaires et les modalités de leur intégration dans NosCircuitsCourts.
+  + Mettre en forme et structurer les données collectées pour permettre leur exploitation dans l’outil.
+  + Participer à l’intégration effective des données consolidées dans la base géoréférencée.
+  + Définir une procédure pérenne de remontée, de collecte, de vérification et d’actualisation des informations (contributeurs, modalités, fréquence, responsabilités).
+
+  3. **S'approprier l’outil et transférer les co",2026-12-12
+True,False,inconnu,Stage - Bac+5 - Automatisation du traitement de données OES H/F,CEA,"Le Bourget-du-Lac, Auvergne-Rhône-Alpes, France",2026-12-12,linkedin,https://www.linkedin.com/jobs/view/4476800479,"stage data | Annecy, France",,2026-12-12
+True,False,inconnu,STAGE - Ingénieur R&D IA pour application au développement produit & process injection (H/F),OPmobility,"Sainte-Julie, Auvergne-Rhône-Alpes, France",2026-12-12,linkedin,https://www.linkedin.com/jobs/view/4483490141,"stage data | Annecy, France",,2026-12-12
+True,False,inconnu,Stage  - Ingénieur Développement informatique et gestion des données F/H,EDF,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-12,linkedin,https://www.linkedin.com/jobs/view/4501595125,"data intern | Chambéry, France",,2026-12-12
+True,False,inconnu,Intern - Data Science (Summer 2027),GTI Energy,Greater Chicago Area,2026-12-12,linkedin,https://www.linkedin.com/jobs/view/4483400105,data science intern outdoor | United States,,2026-12-12
+True,False,inconnu,"Stage en conseil CTO Advisory – Coder avec l’IA, nouvelles frontières du développement pour les entreprises",Wavestone,"Grand-Lancy, Geneva, Switzerland",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4499160785,machine learning intern | Switzerland,,2026-12-12
+False,True,inconnu,Data Analyst Intern,Chicago Fire FC,"Chicago, IL, USA",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4497761716,data science intern outdoor | United States,,2026-12-12
+False,False,non,Intern Data S&R,dsm-firmenich,"Kaiseraugst, AG, Switzerland",2026-12-11,indeed,https://ch.indeed.com/viewjob?jk=dd51aa45bc5c09e0,data science intern | Switzerland,"**Position**: Intern Data S&R
 
 **Location**: Kaiseraugst, Switzerland
 
@@ -12,8 +50,8 @@ As innovators in nutrition, health, and beauty, dsm-firmenich reinvents, manufac
 
 At dsm-firmenich, being a force for good is not optional. Diversity, Equity & Inclusion is a shared responsibility woven into our daily work to not only benefit our People, Customers & Communities but also drive business value. Equal access to opportunities is a given, belonging is a shared feeling, authenticity is celebrated.
 
-As the successful candidate, you will join the Science & Research community, in the Analytical Sciences Switzerland department in Kaiseraugst as intern and contribute to the development of our applied scientific capabilities. High-resolution mass spectrometry generates complex datasets that require robust processing, quality control, and harmonisation to enable advanced AI-assisted analysis. At the same time, current workflows for accessing and processing Bruker high-resolution mass spectrometry data present opportunities for optimisation. To unlock the full potential of our internally generated analytical data, this thesis will focus on making data AI-ready while improving the efficiency and reliability",2026-12-11
-True,False,non,Stage Data Scientist Bac+4/5 (H/F),Volvo Group,"Saint-Priest, ARA, France",2026-12-11,indeed,https://fr.indeed.com/viewjob?jk=20f407ad9d930ab8,"stage data | Chambéry, France","Le transport est au cœur de notre société. Pourquoi ne pas mettre votre compétence au service de l’élaboration des solutions de transport et infrastructure durables de demain ? Si vous souhaitez agir à l'échelle mondiale en travaillant sur les technologies les plus avancées et avec les meilleures équipes, alors nous pourrions parfaitement nous entendre.
+As the successful candidate, you will join the Science & Research community, in the Analytical Sciences Switzerland department in Kaiseraugst as intern and contribute to the development of our applied scientific capabilities. High-resolution mass spectrometry generates complex datasets that require robust processing, quality control, and harmonisation to enable advanced AI-assisted analysis. At the same time, current workflows for accessing and processing Bruker high-resolution mass spectrometry data present opportunities for optimisation. To unlock the full potential of our internally generated analytical data, this thesis will focus on making data AI-ready while improving the efficiency and reliability",2026-12-12
+False,False,non,Stage Data Scientist Bac+4/5 (H/F),Volvo Group,"Saint-Priest, ARA, France",2026-12-11,indeed,https://fr.indeed.com/viewjob?jk=20f407ad9d930ab8,"stage data | Chambéry, France","Le transport est au cœur de notre société. Pourquoi ne pas mettre votre compétence au service de l’élaboration des solutions de transport et infrastructure durables de demain ? Si vous souhaitez agir à l'échelle mondiale en travaillant sur les technologies les plus avancées et avec les meilleures équipes, alors nous pourrions parfaitement nous entendre.
 
 **Ce que vous ferez**
 ---------------------
@@ -30,51 +68,7 @@ Les travaux porteront notamment sur des sujets liés à la Customer Experience, 
 * Traduire une problématique métier en cas d’usage Data Science clairement défini
 * Explorer, préparer et analyser les données nécessaires à la résolution du problème
 * Développer et comparer des modèles statistiques ou de machine learning adaptés au cas d’usage
-* Produire un prototype fiable, explicable et mesurable, prêt à être transmis aux é",2026-12-11
-True,False,inconnu,Stage Consultant AI & Data: Accélérer l'intégration des solutions Data et IA dans les métiers,Wavestone,"Grand-Lancy, Geneva, Switzerland",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4499158938,data engineer intern | Switzerland,,2026-12-11
-True,False,inconnu,Stage - Data Analyst BL RFSOI,Soitec,"Bernin, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4491636177,"data intern | Annecy, France",,2026-12-11
-True,False,inconnu,STAGE - Détection des dérives des tests photoniques par statistique et IA - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4492490848,"data intern | Annecy, France",,2026-12-11
-True,False,inconnu,Stage - Ingénieur Développement informatique et gestion des données F/H,Framatome,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4500137539,"data intern | Chambéry, France",,2026-12-11
-True,False,inconnu,"Stage – Data, IA & Innovation Collaborative – F/H",Schneider Electric,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500678785,"data intern | Chambéry, France",,2026-12-11
-True,False,inconnu,Stage en durabilité - Méthodologie ACV et collecte de données en micro-électronique H/F,CEA,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4483674015,"stage data | Chambéry, France",,2026-12-11
-True,False,probable,Internship - AI Engineering - 6 months,Jet Aviation,"Basel, Basel, Switzerland",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4494190162,data engineer intern | Switzerland,,2026-12-11
-True,False,probable,Internship: On-board AI for Autonomous Spacecraft,Solenix,"Basel, Basel, Switzerland",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4500159350,data engineer intern | Switzerland,,2026-12-11
-True,False,probable,Werkstudent/in Data Analytics (Teilzeit parallel zum Masterstudium),Kanton Luzern,"Emmenbrücke, Lucerne, Switzerland",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4491583480,stage data scientist | Switzerland,,2026-12-11
-True,False,oui,Internship Sales Analytics (m/f/d),Bayer,"Zürich, ZH, Switzerland",2026-12-11,indeed,https://ch.indeed.com/viewjob?jk=75a8746867ab3d9c,data science intern | Switzerland,"**At Bayer, we believe work should matter. Every day, our teams push toward a future where ""Health for all, Hunger for none"" is within reach, and every role, from the lab to the field to the boardroom, helps us get there. We give people the ownership to shape outcomes, the support to grow through new skills and experiences, and a global community where different perspectives are valued. If you want your work to count and the room to become your best, you'll find it here.**
-
-  
-
-**We’re changing the way we work at Bayer, for higher productivity, faster innovation, and better results. We call it Dynamic Shared Ownership (DSO). Learn more about what DSO will mean for you in your new role here** **https://www.bayer.com/en/strategy/strategy**
-
-  
-
-**YOUR TASKS AND RESPONSIBILITIES**
-===================================
-
-  
-
-Bayer is a global enterprise with core competencies in Life Science fields of health care and agriculture. Its products and services are designed to benefit people and improve their quality of life. At Bayer, you can be part of a culture where we value the passion of our employees to innovate and give them the power to change.
-
-  
-
-As an Intern Sales Analytics, you support the local Sales organization in Switzerland by transforming sales and customer data into clear, reliable insights that enable data-driven decisions. You work closely with Key Account Managers, Brand Managers, and cross-functional colleagues in Marketing, Supply, and Finance to develop impactful reporting, strengthen sales operations, and explore innovative AI-assisted analytics solutions.
-
-  
-
-We are looking for interns or working students, the workload can range from 60–80%, duration 12 months.
-
-  
-
-**KEY TASKS**
-=============
-
-  
-
-* Develop, maintain, and enhance Power BI dashboards to provide actionable sales insights;
-* Prepare, process, consolidate, and integrate recurring customer sales data;
-* Manage data imports and transformations using Excel and Power Query;
-* Ensure data a",2026-12-11
-False,True,inconnu,Stagiaire Analytics Engineer,Richemont,"Buttes, Neuchâtel, Switzerland",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4483249083,data engineer intern | Switzerland,,2026-12-11
+* Produire un prototype fiable, explicable et mesurable, prêt à être transmis aux é",2026-12-12
 False,False,non,"Digital, Data & Procurement Analyst Intern",TotalEnergies,"Genève, GE, Switzerland",2026-12-10,indeed,https://ch.indeed.com/viewjob?jk=846bcff4194737ae,data science intern | Switzerland,"Pays
 
 Suisse
@@ -119,92 +113,22 @@ You will contribute to practical projects aimed at improving operational efficie
 
 A major part of your internship will be dedicated to our Invoicing Automation Program: with around 40,000 invoices processed every year, OTS offers a rare playground to apply automation, data and AI at scale – and to see the concrete impact of your work from day one.
 
-As part of the Procurement team, you will also support the Project Manager in coordinating and following up on projects, working closely with internal stakeholders ",2026-12-11
-False,False,non,Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy,Groupe Talents Handicap,"Montagny-les-Lanches, ARA, France",2026-12-09,indeed,https://fr.indeed.com/viewjob?jk=1c030e04497fca2d,"data intern | Annecy, France","*En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.*
-
-*L'entreprise* ***Sopra Steria*** *recherche actuellement des profils :*
-
-  
-
-Sopra Steria, acteur majeur de la Tech en Europe avec 56000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services numériques et d’édition de logiciels. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, combinant une connaissance approfondie des secteurs d’activité et des technologies innovantes à une approche résolument collaborative. Sopra Steria place l’humain au centre de son action et s’engage auprès de ses clients à tirer le meilleur parti du digital pour construire un avenir positif. En 2023, le Groupe a réalisé un chiffre d’affaires de 5,8 milliards d’euros.
-
-***The world is how we shape it***
-
-\n\n**Description du poste**
-
-Intéressé/e par la transformation digitale et les innovations technologiques ?
-
-Voici 4 bonnes raisons de rejoindre la région Auvergne Rhône-Alpes :
-
-* Une variété de projets pour des entreprises locales et des grands groupes dans des secteurs divers : énergie, télécoms, transports, industrie, tertiaire, banque, santé, services publics ;
-* Des postes diversifiés en intégration sur des domaines innovants : Cloud, Big Data, IA, SAP ;
-* Un accompagnement RH, une proximité managériale et des perspectives de carrière ;
-* Des équipes dynamiques à taille humaine et des communautés métier aux compétences variées.
-
-Par exemple, nous vous proposons de prendre part à l’initiative Tech’me UP qui a pour but de valoriser les filières techniques chez Sopra Steria.
-
-Les axes principaux sont les suivants :
-
-* Excellence Tech : dévelo",2026-12-11
-False,False,non,Data Engineer - Stage,Groupe Talents Handicap,"Montbonnot-Saint-Martin, ARA, France",2026-12-09,indeed,https://fr.indeed.com/viewjob?jk=19599eaf64f85262,"stage data | Annecy, France","*En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.*
-
-*L'entreprise* ***Capgemini*** *recherche actuellement des profils :*
-
-  
-
-Partenaire mondial de la transformation business et technologique, Capgemini intègre la puissance de l’IA pour créer de la valeur pour ses clients. Nous imaginons le futur des organisations et le rendons réel grâce à l’IA, à la technologie et à nos talents. Depuis près de 60 ans, nous sommes un groupe responsable et multiculturel, avec 420000 collaborateurs dans plus de 50 pays. Capgemini propose des services et des solutions de bout en bout, en mobilisant son expertise sectorielle, son écosystème de partenaires et ses compétences de pointe en stratégie, technologie, design, ingénierie et opérations. Le Groupe a réalisé un chiffre d’affaires mondial de 22,1 milliards d’euros en 2024.
-
-Choisir Capgemini, c’est avoir la possibilité de faire la différence, que ce soit pour les plus grandes entreprises du monde ou pour la société.
-
-Nous recherchons des talents pour entreprendre, inventer, oser, accompagner et construire un avenir inclusif et durable. Ensemble, donnons à la technologie cette touche humaine dont le monde a besoin.
-
-Make it real\* | www.capgemini.com
-
-\n\n
-
-En tant que stagiaire Data Engineer, vos missions principales seront les suivantes :
-
-* Intervenir sur différents projets réalisés au sein de l’équipe Data Value dans un environnement Agile et Cloud.
-* Contribuer à la gestion de la qualité des données, à leur extraction et à leur analyse.
-* Contribuer à la mise en place et à l’amélioration des pipelines de données dans un environnement Cloud.
-* Participer à la présentation des données sous leur forme raffinée.
-* Participer aux cérémonies agiles et aux démonstrations clients.
-
-\n\nEn recherche d’un stage de fin d’étude pour valider ",2026-12-11
-False,False,non,"STAGE - Développement logiciel, web et bases de données M/F",STMicroelectronics,"Grenoble, ARA, France",2026-12-09,indeed,https://fr.indeed.com/viewjob?jk=378b97623e603b46,"stage data | Chambéry, France","Chez ST, nous croyons à la puissance de la technologie pour stimuler l'innovation et avoir un impact positif sur les personnes, les entreprises et la société. Nous sommes une entreprise mondiale de semi-conducteurs, et notre technologie avancée ainsi que nos puces constituent la partie invisible du monde dans lequel nous vivons aujourd'hui.
-
-  
-  
-
-Lorsque vous rejoignez ST, vous faites partie d'une entreprise globale de plus de 115 nationalités et présente dans 40 pays, avec plus de 50 000 créateurs et fabricants de technologies microélectroniques à travers le monde ! Tous ensemble, nous formons une seule et même ST.
-
-Développer des technologies nécessite plus que du talent : il faut des personnes incroyables qui comprennent la culture de collaboration et de respect. Il faut des personnes passionnées, et avec l’envie de bouleverser le statu quo, de repousser les limites et de stimuler l'innovation, tout en libérant leur potentiel.
-
-  
-  
-
-ST a reçu la certification Top Employer France et le label HappyTrainees 2024 qui nous reconnaissent en tant qu’employeur de référence et démontrent notre engagement à placer l’humain au cœur de nos priorités.
-
-**A propos de vos missions**
-
-Au sein de l’organisation **GQR (Global Quality & Reliability)** , intégrant 9 laboratoires Qualité en Europe, aux États-Unis et en Asie, vous rejoindrez une équipe d’une vingtaine de personnes à Grenoble.
-
-Vous contribuerez à faire évoluer une solution utilisée pour suivre l’activité des laboratoires d’analyse de défaillance et gérer l’accès à leurs équipements. Elle associe un lecteur RFID, un logiciel client en Python, une base de données SQL et une interface web en PHP et JavaScript.
-
-Votre stage portera principalement sur les développements web et la gestion des données. Vous serez notamment amené·e à :
-
-* Concevoir de nouvelles fonctionnalités et améliorer l’expérience utilisateur de l’interface web ;
-* Développer un mécanisme de mise à jour et de synchronisation entre plusieurs bases de ",2026-12-11
-False,False,inconnu,Data Science Internship - 6 months (H/F),Avery Dennison,"Champ-sur-Drac, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4501330385,"data intern | Chambéry, France",,2026-12-11
-False,False,inconnu,STAGE – Data Analyst & transformation digitale – F/H,Thales,"Moirans, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4492439046,"data intern | Annecy, France",,2026-12-11
-False,False,inconnu,"STAGE - Data scientist, contexte international - assurance qualité - F/H",Thales,"Moirans, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4484942973,"data intern | Annecy, France",,2026-12-11
-False,False,inconnu,STAGE - Data Analyst - Mars 2027 - (H/F),Danone,"Évian-les-Bains, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4492433302,"data intern | Annecy, France",,2026-12-11
-False,False,inconnu,Stage - Bac+5 - Ingénieur - machine learning H/F,CEA,"Le Bourget-du-Lac, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4474998804,"data intern | Annecy, France",,2026-12-11
-False,False,inconnu,STAGE - IA pour la modélisation SPICE de transistors - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4492086583,"data intern | Annecy, France",,2026-12-11
-False,False,inconnu,STAGE – Ingénieur traitement d’images médicales & IA – F/H,Thales,"Moirans, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500880905,"stage data | Annecy, France",,2026-12-11
-False,False,inconnu,Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy,Sopra Steria,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500693565,"stage data | Annecy, France",,2026-12-11
-False,False,inconnu,Stage – IA Agentique pour détection et investigation d’anomalies Industrielles – F/H,Schneider Electric,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500676772,"data intern | Chambéry, France",,2026-12-11
-False,False,inconnu,Stage Ingénieur : L'IA appliquée à l'implémentation physique des circuits numériques (F/H),NXP Semiconductors,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4491190169,"stage data | Chambéry, France",,2026-12-11
+As part of the Procurement team, you will also support the Project Manager in coordinating and following up on projects, working closely with internal stakeholders ",2026-12-12
+False,False,inconnu,Stage Consultant AI & Data: Accélérer l'intégration des solutions Data et IA dans les métiers,Wavestone,"Grand-Lancy, Geneva, Switzerland",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4499158938,data science intern | Switzerland,,2026-12-12
+False,False,inconnu,Stage - Data Analyst BL RFSOI,Soitec,"Bernin, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4491636177,"stage data | Annecy, France",,2026-12-12
+False,False,inconnu,STAGE - Détection des dérives des tests photoniques par statistique et IA - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4492490848,"stage data | Annecy, France",,2026-12-12
+False,False,inconnu,Data Science Internship - 6 months (H/F),Avery Dennison,"Champ-sur-Drac, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4501330385,"data intern | Chambéry, France",,2026-12-12
+False,False,inconnu,Stage - Ingénieur Développement informatique et gestion des données F/H,Framatome,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4500137539,"data intern | Chambéry, France",,2026-12-12
+False,False,inconnu,STAGE – Data Analyst & transformation digitale – F/H,Thales,"Moirans, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4492439046,"stage data | Annecy, France",,2026-12-12
+False,False,inconnu,STAGE – Ingénieur traitement d’images médicales & IA – F/H,Thales,"Moirans, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500880905,"stage data | Annecy, France",,2026-12-12
+False,False,inconnu,STAGE - Data Analyst - Mars 2027 - (H/F),Danone,"Évian-les-Bains, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4492433302,"stage data | Annecy, France",,2026-12-12
+False,False,inconnu,Stage - Bac+5 - Ingénieur - machine learning H/F,CEA,"Le Bourget-du-Lac, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4474998804,"stage data | Annecy, France",,2026-12-12
+False,False,inconnu,STAGE - IA pour la modélisation SPICE de transistors - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4492086583,"stage data | Annecy, France",,2026-12-12
+False,False,inconnu,"STAGE - Data scientist, contexte international - assurance qualité - F/H",Thales,"Moirans, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4484942973,"data intern sports | Annecy, France",,2026-12-12
+False,False,inconnu,"Stage – Data, IA & Innovation Collaborative – F/H",Schneider Electric,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500678785,"data intern | Chambéry, France",,2026-12-12
+False,False,inconnu,Stage – IA Agentique pour détection et investigation d’anomalies Industrielles – F/H,Schneider Electric,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500676772,"data intern | Chambéry, France",,2026-12-12
+False,False,probable,Internship - AI Engineering - 6 months,Jet Aviation,"Basel, Basel, Switzerland",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4494190162,data science intern | Switzerland,,2026-12-12
+False,False,probable,Internship: On-board AI for Autonomous Spacecraft,Solenix,"Basel, Basel, Switzerland",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4500159350,data science intern | Switzerland,,2026-12-12
 False,False,probable,Machine Learning Engineer Intern (Search) MLPT,Apple,"Zürich, ZH, Switzerland",2026-12-10,indeed,https://ch.indeed.com/viewjob?jk=838b808c51a58955,data science intern | Switzerland,"Summary
   
   
@@ -223,9 +147,40 @@ Minimum Qualifications
 
 * Currently pursuing a Master's or PhD in Computer Science/Engineering, Machine Learning, Statistics, Mathematics or a related field.
 * Experience with at least one of: Python, Go, C/C++, Rust
-* Solid foundation in machine learning, shown through coursework, research or proj",2026-12-11
-False,False,probable,"SLAM / Computer Vision Intern, RIVR",RIVR,"Zurich, Zurich, Switzerland",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500885823,data engineer intern | Switzerland,,2026-12-11
-False,False,probable,Internship Teleoperation & Data Labeling - Switzerland,Sereact,"St Gallen, St Gallen, Switzerland",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4490451202,data engineer intern | Switzerland,,2026-12-11
-False,False,probable,"Applied Scientist Intern - VLA and DATA, RIVR",RIVR,"Zurich, Zurich, Switzerland",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4489631443,data engineer intern | Switzerland,,2026-12-11
-False,False,probable,Internship - SCM Data Analysis - 6 months,Jet Aviation,"Basel, Basel, Switzerland",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4492909734,data engineer intern | Switzerland,,2026-12-11
-False,False,probable,Praktikant:in Quality Management & Data Analytics,V-ZUG,"Zug, Zug, Switzerland",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4499385069,data engineer intern | Switzerland,,2026-12-11
+* Solid foundation in machine learning, shown through coursework, research or proj",2026-12-12
+False,False,probable,"SLAM / Computer Vision Intern, RIVR",RIVR,"Zurich, Zurich, Switzerland",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500885823,machine learning intern | Switzerland,,2026-12-12
+False,False,probable,Internship Teleoperation & Data Labeling - Switzerland,Sereact,"St Gallen, St Gallen, Switzerland",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4490451202,machine learning intern | Switzerland,,2026-12-12
+False,False,oui,Internship Sales Analytics (m/f/d),Bayer,"Zürich, ZH, Switzerland",2026-12-11,indeed,https://ch.indeed.com/viewjob?jk=75a8746867ab3d9c,data science intern | Switzerland,"**At Bayer, we believe work should matter. Every day, our teams push toward a future where ""Health for all, Hunger for none"" is within reach, and every role, from the lab to the field to the boardroom, helps us get there. We give people the ownership to shape outcomes, the support to grow through new skills and experiences, and a global community where different perspectives are valued. If you want your work to count and the room to become your best, you'll find it here.**
+
+  
+
+**We’re changing the way we work at Bayer, for higher productivity, faster innovation, and better results. We call it Dynamic Shared Ownership (DSO). Learn more about what DSO will mean for you in your new role here** **https://www.bayer.com/en/strategy/strategy**
+
+  
+
+**YOUR TASKS AND RESPONSIBILITIES**
+===================================
+
+  
+
+Bayer is a global enterprise with core competencies in Life Science fields of health care and agriculture. Its products and services are designed to benefit people and improve their quality of life. At Bayer, you can be part of a culture where we value the passion of our employees to innovate and give them the power to change.
+
+  
+
+As an Intern Sales Analytics, you support the local Sales organization in Switzerland by transforming sales and customer data into clear, reliable insights that enable data-driven decisions. You work closely with Key Account Managers, Brand Managers, and cross-functional colleagues in Marketing, Supply, and Finance to develop impactful reporting, strengthen sales operations, and explore innovative AI-assisted analytics solutions.
+
+  
+
+We are looking for interns or working students, the workload can range from 60–80%, duration 12 months.
+
+  
+
+**KEY TASKS**
+=============
+
+  
+
+* Develop, maintain, and enhance Power BI dashboards to provide actionable sales insights;
+* Prepare, process, consolidate, and integrate recurring customer sales data;
+* Manage data imports and transformations using Excel and Power Query;
+* Ensure data a",2026-12-12
