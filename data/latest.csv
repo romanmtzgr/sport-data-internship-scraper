@@ -1,6 +1,121 @@
 nouveau,secteur_prioritaire,allemand_requis,title,company,location,date_posted,site,job_url,recherche,description,date_fichier
-True,True,inconnu,Run Research Data Science Intern (Undergraduate),Brooks Running,"Seattle, WA, USA",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4501128127,data science intern outdoor | United States,,2026-12-16
-True,False,non,[STAGE] Ingénieur(e) DATA/DOC - H/F,LGM,"Grenoble, ARA, France",2026-12-16,indeed,https://fr.indeed.com/viewjob?jk=bc0f97c6b5ace328,"stage data | Chambéry, France","**Description du poste**
+True,False,non,STAGE – Data Analyst – F/H,Thales,"Moirans, ARA, France",2026-12-17,indeed,https://fr.indeed.com/viewjob?jk=93127632cd6c09b0,"stage data | Annecy, France","Lieu : Moirans, France
+
+**Construisons ensemble un avenir de confiance**
+------------------------------------------------
+
+Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.
+
+**Nos engagements, vos avantages**
+----------------------------------
+
+* Notre savoir-faire technologique
+* Notre attention portée à l’équilibre des collaborateurs
+* Un environnement inclusif et bienveillant
+* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)
+
+**Votre quotidien**
+-------------------
+
+Venez découvrir le site de Moirans, Un site à taille humaine avec un très bel environnement. Venir travailler à Moirans c'est : une ambiance conviviale et chaleureuse, des projets intéressants en ingénierie, les montagnes à proximité.
+
+Au sein d’une équipe dédiée à l’industrialisation et à la maîtrise technique, vous contribuerez au développement de l’**analyse de données** appliquée aux activités de production.
+
+Dans un environnement industriel où la maîtrise des flux et de la qualité constitue un enjeu majeur, vous participerez à la valorisation des données existantes afin de faciliter la prise de décision et d’identifier des leviers d’amélioration de la performance.
+
+Ce stage vous permettra de travailler au contact des équipes de production et des systèmes d’information, avec une perspective de poursuite en **alternance dans le cadre d’un Master 2**.
+
+Vous serez amené à :
+
+* Explorer et analyser les **données industrielles** disponibles, notamment le",2026-12-17
+True,False,inconnu,STAGE - BUT - Traitements des données H/F,CEA,"Le Bourget-du-Lac, Auvergne-Rhône-Alpes, France",2026-12-17,linkedin,https://www.linkedin.com/jobs/view/4477580357,"stage data | Annecy, France",,2026-12-17
+True,False,probable,Internship Quant Research & Data Products,SIX,"Zurich, Zurich, Switzerland",2026-12-17,linkedin,https://www.linkedin.com/jobs/view/4503448457,data science intern | Switzerland,,2026-12-17
+True,False,probable,Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding,Apple,"Zurich, Zurich, Switzerland",2026-12-17,linkedin,https://www.linkedin.com/jobs/view/4502322603,data science intern | Switzerland,,2026-12-17
+True,False,probable,Intern in Data and AI Products (80-100%),Climeworks,"Zürich, ZH, Switzerland",2026-12-16,indeed,https://ch.indeed.com/viewjob?jk=112fae276e6d0cec,data science intern | Switzerland,"* **Turning Data into Impact:** You will work across the full data and AI stack, from raw plant and business data to agents and dashboards, to deliver insights that help Climeworks scale its technology.
+
+* **Data Analytics:** You will develop and maintain Python scripts and SQL queries that process and analyze data from our production plants, R&D facilities, and business systems to support reporting and decision-making.
+
+* **Data Engineering:** You will author data pipelines and deploy your code to our data platform. With peer support and code reviews from your teammates, you will learn to write production-grade code and build scalable solutions.
+
+* **Analytics Tools & Dashboards:** You will build user-facing dashboards and contribute to internal analytics tools and products that make insights accessible and actionable for colleagues across the business.
+
+* **Agentic AI Development:** You will use AI in your daily work to speed up development and analysis. You will contribute agent instructions and playbooks that enforce our standards and capture organizational expertise and build custom agents that automate routine work.
+
+* **Collaboration with Business Partners:** You will work closely with colleagues across the business in Operations, Technology, or Commercial units, to understand their requirements and translate them into data and AI solutions that drive decisions and action. Specific projects will be defined together based on team priorities and your interests.
+* **Experience:** You are currently enrolled in or have recently completed a master’s degree in Computer Science, Data Science, Engineering, or a related field, preferably with a focus on data engineering, machine learning, or AI. Hands-on project experience with data pipelines or AI applications will be a plus.
+
+* **Technical Proficiency:** You are proficient in Python and SQL. Familiarity with cloud platforms, dashboarding tools, or the Microsoft Copilot ecosystem is a plus. Experience building with AI",2026-12-17
+True,False,probable,Research Intern - AI Security,Exponential Security Labs,"Zürich, ZH, Switzerland",2026-12-16,indeed,https://ch.indeed.com/viewjob?jk=59ff60c7117f4d8d,machine learning intern | Switzerland,"Build security environments, adversarial agents, and evaluations for frontier AI systems.
+
+**Location:** Tübingen / London / Zurich  
+**Employment:** Internship
+
+**The role**
+------------
+
+You will work across AI security, machine learning, and research engineering alongside the core team. You will take ownership of a technically ambitious project in agent security, from designing and implementing the approach to running experiments and communicating the results.
+
+**What you’ll work on**
+-----------------------
+
+* Develop and evaluate security environments, agent training methods, attacks, or defenses
+* Run controlled experiments with clear baselines and verifiable outcomes
+* Analyze model behavior and communicate the results to the team
+* Contribute code, evaluations, and research findings that remain useful after the internship
+
+**What we’re looking for**
+--------------------------
+
+* Current study or recent work in machine learning, computer science, security, or a related field
+* Strong programming skills and experience building or evaluating machine-learning systems
+* Curiosity about AI agents and the discipline to investigate failures carefully
+* Ability to work independently and ask for feedback early
+
+**Useful experience**
+---------------------
+
+* LLMs, reinforcement learning, or agentic systems
+* Adversarial machine learning, red teaming, or AI safety evaluations
+* Research codebases, reproducible experiments, or open-source contributions
+* A previous research project, thesis, or technical publication
+
+**What we offer**
+-----------------
+
+* Competitive compensation
+* Flexible hours and a remote-friendly setup
+* Vacation, learning, and conference budget
+* Research freedom in a high-trust environment
+
+**Work with us**
+----------------
+
+Submit your CV, a short note, and links to work that shows how you think and build using the application form.",2026-12-17
+True,False,probable,Internship - AI Agentic Engineering (100%),Belimo,"Hinwil, Zurich, Switzerland",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4502185180,machine learning intern | Switzerland,,2026-12-17
+False,True,non,Master Data & Supply Chain Excellence Intern (m/f/x) - 6 month mission,BREITLING,"La Chaux-de-Fonds, NE, Switzerland",2026-12-14,indeed,https://ch.indeed.com/viewjob?jk=fa02cef64a7fc514,"data intern | Lausanne, Switzerland","**We are a dedicated Squad on a mission to redefine Swiss watchmaking, rooted in our legacy since 1884. Driven by innovation and precision we create timepieces that combine modern-retro design with casual, approachable, and sustainable luxury — powered by passionate teams around the world.**
+
+Join our vibrant team in La Chaux-de-Fonds as a **Master Data & Supply Chain Excellence Intern** and be part of something extraordinary!
+
+At the crossroads of operations and data, this internship offers a unique opportunity to contribute to the structuring and transformation of Master Data within the Supply Chain, and to make it the company's single source of truth.
+  
+Your mission will be to support the definition and deployment of a robust data governance framework, ensuring the reliability, consistency and performance of critical data. The central challenge is to make sure that every system relying on this data — SAP and beyond — draws consistently on this common reference, rather than maintaining parallel or diverging versions. Beyond Master Data itself, you will also bring this same rigor in data and process to ongoing Supply Chain continuous improvement projects, directly contributing to operational excellence and informed decision-making across the organization.
+
+**Your contribution:**
+
+**You structure Master Data governance**
+
+* You contribute to defining data governance standards, roles and processes.
+* You support the formalization of data ownership and responsibilities (RACI).
+* You participate in documenting governance rules and guidelines.
+You map existing data flows and validation workflows, identifying inefficiencies and opportunities for improvement.  
+
+**You ensure Master Data quality and establish it as the shared reference across systems:**
+
+* You define and monitor data quality KPIs and support the implementation of data controls and validation rules.
+* You participate in data cleansing and correction initiatives, tracking their impact over time.
+* You ident",2026-12-17
+False,True,inconnu,Run Research Data Science Intern (Undergraduate),Brooks Running,"Seattle, WA, USA",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4501128127,data science intern outdoor | United States,,2026-12-17
+False,False,non,[STAGE] Ingénieur(e) DATA/DOC - H/F,LGM,"Grenoble, ARA, France",2026-12-16,indeed,https://fr.indeed.com/viewjob?jk=bc0f97c6b5ace328,"stage data | Chambéry, France","**Description du poste**
 ------------------------
 
 **Ce que nous pouvons accomplir ensemble:**
@@ -30,36 +145,7 @@ Etudiant(e) en école d'Ingénieur, vous êtes motivé et avez envie de dévelop
 
 La mission du Groupe LGM, c’est de concevoir pour les grands groupes industriels des solutions innovantes uniques (produits, organisationnelles ou technologiques), permettant d’améliorer les performances des grands systèmes et infrastructures complexes, durant les phases d’exploitation et de maintenance.
 
-LGM, c’est l’entité historique du Groupe, c’est par elle que tout a démarré, il y a plus de 30 ans. Aujourd’hui, LGM ce sont près de 900 collaborateurs présents en France et à l’international, qui analysent, optimisent et pilotent la conception, l’exploitati",2026-12-16
-True,False,inconnu,Machine Learning Engineer Intern - Computer Vision,Harmattan AI,"Lausanne, Vaud, Switzerland",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4492064730,data science intern | Switzerland,,2026-12-16
-True,False,inconnu,Data Specialist Intern,Merz Aesthetics,"Lonay, Vaud, Switzerland",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494617399,data science intern | Switzerland,,2026-12-16
-True,False,inconnu,STAGE - Cohérence et accessibilité de données pour des indicateurs de performances - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494188734,"stage data | Annecy, France",,2026-12-16
-True,False,inconnu,STAGE — IA agentique pour la conception analogique F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494624818,"stage data | Annecy, France",,2026-12-16
-True,False,inconnu,Stage – Data Analyste en Finance (IA & power BI ) H/F,Air Liquide,"Sassenage, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4486411337,"data intern | Chambéry, France",,2026-12-16
-True,False,inconnu,STAGE - Développeur Python / Application d'analyse de données et génération de rapport F/H,STMicroelectronics France,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494625903,"data intern | Chambéry, France",,2026-12-16
-True,False,probable,Intern in Data Engineering & Rotordynamics 100%,Everllence,"Zurich, Zurich, Switzerland",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494917033,data science intern | Switzerland,,2026-12-16
-False,True,non,Master Data & Supply Chain Excellence Intern (m/f/x) - 6 month mission,BREITLING,"La Chaux-de-Fonds, NE, Switzerland",2026-12-14,indeed,https://ch.indeed.com/viewjob?jk=40688426c07e8f1a,"data intern | Lausanne, Switzerland","**We are a dedicated Squad on a mission to redefine Swiss watchmaking, rooted in our legacy since 1884. Driven by innovation and precision we create timepieces that combine modern-retro design with casual, approachable, and sustainable luxury — powered by passionate teams around the world.**
-
-Join our vibrant team in La Chaux-de-Fonds as: a **Master Data & Supply Chain Excellence Intern** and be part of something extraordinary!
-
-At the crossroads of operations and data, this internship offers a unique opportunity to contribute to the structuring and transformation of Master Data within the Supply Chain, and to make it the company's single source of truth.
-  
-Your mission will be to support the definition and deployment of a robust data governance framework, ensuring the reliability, consistency and performance of critical data. The central challenge is to make sure that every system relying on this data — SAP and beyond — draws consistently on this common reference, rather than maintaining parallel or diverging versions. Beyond Master Data itself, you will also bring this same rigor in data and process to ongoing Supply Chain continuous improvement projects, directly contributing to operational excellence and informed decision-making across the organization.
-
-**Your contribution:**
-
-**You structure Master Data governance**
-
-* You contribute to defining data governance standards, roles and processes.
-* You support the formalization of data ownership and responsibilities (RACI).
-* You participate in documenting governance rules and guidelines.
-You map existing data flows and validation workflows, identifying inefficiencies and opportunities for improvement.  
-
-**You ensure Master Data quality and establish it as the shared reference across systems:**
-
-* You define and monitor data quality KPIs and support the implementation of data controls and validation rules.
-* You participate in data cleansing and correction initiatives, tracking their impact over time.
-* You iden",2026-12-16
+LGM, c’est l’entité historique du Groupe, c’est par elle que tout a démarré, il y a plus de 30 ans. Aujourd’hui, LGM ce sont près de 900 collaborateurs présents en France et à l’international, qui analysent, optimisent et pilotent la conception, l’exploitati",2026-12-17
 False,False,non,Internship AI Engineer - All Genders,Merck KGaA,"Corsier-sur-Vevey, VD, Switzerland",2026-12-15,indeed,https://ch.indeed.com/viewjob?jk=1685e0716461d8bd,data science intern | Switzerland,"Work Your Magic with us!
 
 Ready to explore, break barriers, and discover more? We know you’ve got big plans – so do we! Our colleagues across the globe love innovating with science and technology to enrich people’s lives with our solutions in Healthcare, Life Science, and Electronics. Together, we dream big and are passionate about caring for our rich mix of people, customers, patients, and planet. That's why we are always looking for curious minds that see themselves imagining the unimaginable with us.
@@ -80,7 +166,7 @@ We develop innovative medicines to improve patients’ lives. Within Global CMC 
 **Your mission**
 ----------------
 
-As an AI Engineer Intern, you will help develop AI-powered solutions for generating Master Batch Records (MBRs) and supporting the review of executed electronic Batch Records (eBRs). You will apply generative AI and agent-based technologies to streamline manufacturing documentation and help compliance teams identify, assess, and d",2026-12-16
+As an AI Engineer Intern, you will help develop AI-powered solutions for generating Master Batch Records (MBRs) and supporting the review of executed electronic Batch Records (eBRs). You will apply generative AI and agent-based technologies to streamline manufacturing documentation and help compliance teams identify, assess, and d",2026-12-17
 False,False,non,Ingénieur IA & Data F/H - Stage de fin d'études,VINCI,"Saint-Priest, ARA, France",2026-12-15,indeed,https://fr.indeed.com/viewjob?jk=d00f2b3fa7d8391e,"stage data | Chambéry, France","Et si vous rejoignez VINCI Facilities Industrie Infrastructure et Technologie, basée à Saint-Priest ? Notre entité est spécialisée dans les solutions dédiées aux bâtiments, à leurs occupants et à l'environnement.
 
   
@@ -123,44 +209,8 @@ Le/la stagiaire devra apporter un regard critique sur les pratiques existantes :
 * Peut-elle être supprimée ou simplifiée ?
 * Peut-elle être standardisée ?
 * Peut-elle être automatisée ?
-* L’inte",2026-12-16
-False,False,non,Intern - AI and Data Solutions (6 months to 1 year),Pictet,"Genève, GE, Switzerland",2026-12-14,indeed,https://ch.indeed.com/viewjob?jk=0cac4157656cd570,"data intern | Lausanne, Switzerland","**Your team**
--------------
-
-Pictet Asset Management (Pictet AM) manages assets for some of the world’s largest institutions, as well as for financial intermediaries and their clients. We welcome independent thinkers and value investment excellence, a long-term perspective and a commitment to client service.
-
-You will see how data informs decisions in asset management and helps shape how teams in our Finance & Manco department use AI.
-
-As an intern in the Business Insights and Services team, you will use data, analytics and artificial intelligence to solve practical problems. You will explore how AI and automation can simplify everyday tasks for Finance & Manco teams and help build visualisations and dashboards that make key business and financial information easier to understand.
-
-You will work with colleagues across the business and with data engineers in our international organisation. You will gain hands-on experience developing and testing AI prototypes and refining them based on feedback from colleagues.
-
-**Your role**
--------------
-
-**AI solutions and prototyping**
-
-* Identifying ways to use AI to improve processes, automate tasks and make day-to-day work easier for colleagues.
-* Contributing to AI experiments, proofs of concept and pilot projects.
-* Helping to design, test and evaluate AI tools, including AI agents.
-* Gathering user feedback and using it to refine prototypes and tools.
-* Preparing documentation, presentations and other materials to share what the team learns.
-* Working with Technology teams to put new ideas into practice.
-
-  
-
-**Data and analytics**
-
-* Collecting, combining, cleaning and organising data from multiple sources.
-* Analysing data to spot trends and patterns and using the findings to inform decisions.
-* Helping to present complex information clearly through well-structured summaries and visuals.
-
-  
-
-**Reporting and dashboards**
-
-* Designing and maintaining standard reporting frameworks and dashboards that track key performance i",2026-12-16
-False,False,non,Unpaid Internship - AI Agents for OCIO Operations and Scheduling Support Intern,International Telecommunication Union (ITU),"Genève, GE, Switzerland",2026-12-14,indeed,https://ch.indeed.com/viewjob?jk=e2265338f270f4ca,"data intern | Lausanne, Switzerland","INTERNATIONAL TELECOMMUNICATION UNION
+* L’inte",2026-12-17
+False,False,non,Unpaid Internship - AI Agents for OCIO Operations and Scheduling Support Intern,International Telecommunication Union (ITU),"Genève, GE, Switzerland",2026-12-14,indeed,https://ch.indeed.com/viewjob?jk=e2265338f270f4ca,"data intern | Geneva, Switzerland","INTERNATIONAL TELECOMMUNICATION UNION
 
   
 
@@ -206,7 +256,7 @@ ORGANIZATIONAL UNIT
 
   
 
-The General Secretariat directs administrative, human and financial resources and activities of the Union, including the implementation of the provisions of the administrative regulations on operational questions, the dissemination of information on telecommunication/ICT matters for operational and other purposes, and the provision of legal advice to the whole of the Union. The General Secretariat coordinates the implementation of the Strategic Plan, monitors the telecommunication/ICT environment and recommends as needed action relating to the Union’s future policies and strategy. The General Secretariat ensures inter-sectora",2026-12-16
+The General Secretariat directs administrative, human and financial resources and activities of the Union, including the implementation of the provisions of the administrative regulations on operational questions, the dissemination of information on telecommunication/ICT matters for operational and other purposes, and the provision of legal advice to the whole of the Union. The General Secretariat coordinates the implementation of the Strategic Plan, monitors the telecommunication/ICT environment and recommends as needed action relating to the Union’s future policies and strategy. The General Secretariat ensures inter-sectora",2026-12-17
 False,False,non,Stage Ingénieur / Master 2 - Développement d’un agent IA pour l’automatisation de notices acoustiques,Egis Group,"Grenoble, ARA, France",2026-12-14,indeed,https://fr.indeed.com/viewjob?jk=acfbd47ed225c911,"stage data | Chambéry, France","**Description de l'entreprise**
 
 **ACOUSTB** est une entreprise spécialisée dans la maîtrise de l’acoustique et des vibrations dans les secteurs du bâtiment, de l’environnement, de l’industrie depuis 30 ans. Forte d’une équipe de plus de 50 collaborateurs répartis sur plusieurs agences en France, **ACOUSTB** connaît une croissance significative, en France et à l’international, avec une progression de 15 % par an ces dernières années. Filiale du groupe **Egis**, qui compte plus de 25 000 collaborateurs à travers le monde, **ACOUSTB** allie la flexibilité d’une PME à la puissance d’un grand groupe et développe des outils de calcul et de mesure pour des problématiques environnementales et vibratoires.
@@ -221,22 +271,27 @@ La pôle bâtiment d’ACOUSTB dispose déjà d’une première matrice décriva
 
 Sujet et objectifs
 
-L’objectif du stage est de concevoir, développer et évaluer une chaîne d’assistance à la production de rapports acoustiques. Il ne s’agit pas de confier intégralement la rédaction à une IA, mais d’identifier les tâches pouvant être automatisées de manière pertinente tout en maintenant l’expertise, la validation et la responsabilité de l’ingénieur au cœur du",2026-12-16
-False,False,inconnu,Stage Ingénieur / Master 2 - Développement d’un agent IA pour l’automatisation de notices acoustiques,Egis en France,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4501978833,"data intern | Chambéry, France",,2026-12-16
-False,False,inconnu,Internship AI Engineer - All Genders,Merck Healthcare,"Corsier, Vaud, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502703209,data science intern | Switzerland,,2026-12-16
-False,False,inconnu,Master's Thesis - AI Innovation Engineer Intern (12 months contract),Pictet Group,"Geneva, Geneva, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4501483017,data science intern | Switzerland,,2026-12-16
-False,False,inconnu,Data Analyst – Amélioration Continue (H/F) - stage,STÄUBLI,"Faverges-Seythenex, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4501478129,"stage data | Annecy, France",,2026-12-16
-False,False,inconnu,STAGE IT & DATA ANALYST – S&OP,Groupe SEB,"Rumilly, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4486853955,"stage data | Annecy, France",,2026-12-16
-False,False,inconnu,Stage - Ingénieur Traitement d'images / Vision par ordinateur F/H,Framatome,"Ugine, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4477556416,"stage data | Annecy, France",,2026-12-16
-False,False,inconnu,Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy,Sopra Steria,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502641480,"stage data | Annecy, France",,2026-12-16
-False,False,inconnu,[STAGE] Ingénieur(e) DATA/DOC - H/F - Grenoble,LGM,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4501811449,"data intern | Chambéry, France",,2026-12-16
-False,False,inconnu,Ingénieur IA & Data F/H - Stage de fin d'études,VINCI Facilities Ouest Rhône-Alpes,"Saint-Priest, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502648799,"data intern | Chambéry, France",,2026-12-16
-False,False,inconnu,Stage Ingénieur R&D : Création d’un outil de base de données matériaux (H/F),BD,"Le Pont-de-Claix, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502728552,"data intern | Chambéry, France",,2026-12-16
-False,False,inconnu,Stage Data Analyst – Migration de tableaux de bord vers Qlik Sense - 100%,HUG - Hopitaux Universitaires de Genève,"Geneva, Geneva, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4499852688,data science intern | Switzerland,,2026-12-16
-False,False,inconnu,Intern - AI and Data Solutions (6 months to 1 year),Pictet Group,"Geneva, Geneva, Switzerland",2026-12-13,linkedin,https://www.linkedin.com/jobs/view/4500925689,data science intern | Switzerland,,2026-12-16
-False,False,probable,"Intern, Risk Data & Analytics",Deloitte,"Zurich, Zurich, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502217334,data science intern | Switzerland,,2026-12-16
-False,False,probable,AI Engineering Internship,ParetoLabs,"Zurich, Zurich, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4500735348,data science intern | Switzerland,,2026-12-16
-False,False,probable,Workforce Optimization / Strategies (Data Science) Intern,Roche,"Rotkreuz, Zug, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4502210166,data science intern | Switzerland,,2026-12-16
-False,False,probable,"Internship in Operational Efficiency Analytics & Digitalization (limited to 6 months, 80-100%, all genders)",Swiss International Air Lines,"Kloten, Zurich, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4500311934,data science intern | Switzerland,,2026-12-16
-False,False,probable,Internship: AI-Powered Technology Radar,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4501243246,data science intern | Switzerland,,2026-12-16
-False,False,probable,AI Internship: Legacy Code Modernization,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4501238525,machine learning intern | Switzerland,,2026-12-16
+L’objectif du stage est de concevoir, développer et évaluer une chaîne d’assistance à la production de rapports acoustiques. Il ne s’agit pas de confier intégralement la rédaction à une IA, mais d’identifier les tâches pouvant être automatisées de manière pertinente tout en maintenant l’expertise, la validation et la responsabilité de l’ingénieur au cœur du",2026-12-17
+False,False,inconnu,Machine Learning Engineer Intern - Computer Vision,Harmattan AI,"Lausanne, Vaud, Switzerland",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4492064730,data science intern | Switzerland,,2026-12-17
+False,False,inconnu,Data Specialist Intern,Merz Aesthetics,"Lonay, Vaud, Switzerland",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494617399,data science intern | Switzerland,,2026-12-17
+False,False,inconnu,STAGE - Cohérence et accessibilité de données pour des indicateurs de performances - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494188734,"stage data | Annecy, France",,2026-12-17
+False,False,inconnu,Stage – Data Analyste en Finance (IA & power BI ) H/F,Air Liquide,"Sassenage, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4486411337,"data intern | Chambéry, France",,2026-12-17
+False,False,inconnu,STAGE - Développeur Python / Application d'analyse de données et génération de rapport F/H,STMicroelectronics France,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494625903,"data intern | Chambéry, France",,2026-12-17
+False,False,inconnu,Stage Ingénieur / Master 2 - Développement d’un agent IA pour l’automatisation de notices acoustiques,Egis en France,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4501978833,"data intern | Chambéry, France",,2026-12-17
+False,False,inconnu,Internship AI Engineer - All Genders,Merck Healthcare,"Corsier, Vaud, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502703209,data science intern | Switzerland,,2026-12-17
+False,False,inconnu,Master's Thesis - AI Innovation Engineer Intern (12 months contract),Pictet Group,"Geneva, Geneva, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4501483017,machine learning intern | Switzerland,,2026-12-17
+False,False,inconnu,Data Analyst – Amélioration Continue (H/F) - stage,STÄUBLI,"Faverges-Seythenex, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4501478129,"stage data | Annecy, France",,2026-12-17
+False,False,inconnu,STAGE IT & DATA ANALYST – S&OP,Groupe SEB,"Rumilly, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4486853955,"stage data | Annecy, France",,2026-12-17
+False,False,inconnu,Stage - Ingénieur Traitement d'images / Vision par ordinateur F/H,Framatome,"Ugine, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4477556416,"stage data | Annecy, France",,2026-12-17
+False,False,inconnu,[STAGE] Ingénieur(e) DATA/DOC - H/F - Grenoble,LGM,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4501811449,"data intern | Chambéry, France",,2026-12-17
+False,False,inconnu,Ingénieur IA & Data F/H - Stage de fin d'études,VINCI Facilities Ouest Rhône-Alpes,"Saint-Priest, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502648799,"data intern | Chambéry, France",,2026-12-17
+False,False,inconnu,Stage Ingénieur R&D : Création d’un outil de base de données matériaux (H/F),BD,"Le Pont-de-Claix, Auvergne-Rhône-Alpes, France",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502728552,"data intern | Chambéry, France",,2026-12-17
+False,False,inconnu,Stage Data Analyst – Migration de tableaux de bord vers Qlik Sense - 100%,HUG - Hopitaux Universitaires de Genève,"Geneva, Geneva, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4499852688,data intern sports | Switzerland,,2026-12-17
+False,False,probable,Intern in Data Engineering & Rotordynamics 100%,Everllence,"Zurich, Zurich, Switzerland",2026-12-16,linkedin,https://www.linkedin.com/jobs/view/4494917033,data intern sports | Switzerland,,2026-12-17
+False,False,probable,"Intern, Risk Data & Analytics",Deloitte,"Zurich, Zurich, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4502217334,data science intern | Switzerland,,2026-12-17
+False,False,probable,AI Engineering Internship,ParetoLabs,"Zurich, Zurich, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4500735348,data science intern | Switzerland,,2026-12-17
+False,False,probable,Stagiaire universitaire Rapports environnementaux et IA,Federal Office for the Environment FOEN,"Ittigen, Berne, Switzerland",2026-12-15,linkedin,https://www.linkedin.com/jobs/view/4501823030,data intern sports | Switzerland,,2026-12-17
+False,False,probable,Workforce Optimization / Strategies (Data Science) Intern,Roche,"Rotkreuz, Zug, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4502210166,data science intern | Switzerland,,2026-12-17
+False,False,probable,"Internship in Operational Efficiency Analytics & Digitalization (limited to 6 months, 80-100%, all genders)",Swiss International Air Lines,"Kloten, Zurich, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4500311934,data science intern | Switzerland,,2026-12-17
+False,False,probable,Internship: AI-Powered Technology Radar,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4501243246,data science intern | Switzerland,,2026-12-17
+False,False,probable,AI Internship: Legacy Code Modernization,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-14,linkedin,https://www.linkedin.com/jobs/view/4501238525,machine learning intern | Switzerland,,2026-12-17
