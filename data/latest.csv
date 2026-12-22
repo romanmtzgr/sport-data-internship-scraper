@@ -1,90 +1,23 @@
 nouveau,secteur_prioritaire,allemand_requis,title,company,location,date_posted,site,job_url,recherche,description,date_fichier
-True,True,inconnu,Data Project Management Intern,Richemont,"Meyrin, Geneva, Switzerland",2026-12-20,linkedin,https://www.linkedin.com/jobs/view/4470356921,data engineer intern | Switzerland,,2026-12-21
-True,False,probable,Quant & Analytics Intern   -   Financial Services Risk Consulting,EY,"Zurich, Zurich, Switzerland",2026-12-20,linkedin,https://www.linkedin.com/jobs/view/4442626669,data engineer intern | Switzerland,,2026-12-21
-False,False,non,Agentic AI Intern,Nestlé,"Lausanne, VD, Switzerland",2026-12-18,indeed,https://ch.indeed.com/viewjob?jk=d180a932df7c7829,data science intern | Switzerland,"**Location:** Lausanne, Switzerland  
-**Contract type / duration:** Internship – 6 months  
-**Start date:** February/March 2027
-
-**Be a force for good and transform your potential into something extraordinary.**
-
-As an **Agentic AI Intern** at **Nestlé Research**, your mission will be to explore how Agentic AI and Large Language Models can contribute to the next generation of digital early warning systems.
-
-You will investigate how autonomous AI agents can identify and analyse emerging signals from large-scale, unstructured external information, such as scientific literature, regulatory publications, news, patents and digital media. Working with domain experts, you will develop and evaluate proof-of-concept approaches that can discover relevant entities and relationships, gather evidence and support the identification of novel emerging signals.
-
-**How you’ll make an impact as** **an Agentic AI** **Intern**
-
-  
-
-* Review state-of-the-art research in Agentic AI, autonomous reasoning and knowledge discovery, and benchmark emerging approaches against existing information extraction and signal detection capabilities
-* Design and develop proof-of-concept autonomous AI agents and workflows for signal detection, relationship discovery and evidence gathering
-* Explore how Agentic AI can identify relevant entities, associations and emerging signals from large-scale, unstructured external information
-* Define and apply validation strategies to assess the relevance and reliability of outcomes produced by autonomous agents
-* Collaborate with domain experts to define early warning use cases, investigate emerging signals and translate requirements into proof-of-concept solutions
-
-**What will make you successful**
-
-  
-
-* Student or recent graduate from a Bachelor or Master degree in Computer Science, Computer Engineering, Data Science, Artificial Intelligence or a related field
-* Strong knowledge of Generative AI and Agentic AI, combined with solid Python programming and data-proce",2026-12-21
-False,False,non,Intern Data Management and Process Monitoring 80-100%,Lonza,"Visp, VS, Switzerland",2026-12-18,indeed,https://ch.indeed.com/viewjob?jk=4ccac75355369f02,data science intern | Switzerland,"The actual location of this job is in Visp, Switzerland.
-
-Every day, our teams across the world work together to turn scientific breakthroughs into life-changing medicines that reach up to 100 million patients a year. Lonza is a place where people can make a unique impact, grow their careers and belong.
-
-We are looking for a motivated student to join our Manufacturing Science & Technology (MSAT) team and support ongoing data management and digitalization activities.
-
-The internship will focus on building controlled and sustainable data structures for process and cleaning data, while supporting existing manual data-management activities until the target solutions are implemented.
-
-**What you will get:**
-
-  
-
-* A dynamic working culture.
-* An inclusive and ethical workplace.
-* A variety of benefits dependent on role and location.
-
-**What you'll do:**
-
-Build data structures for process and cleaning data, including:
-
-* Creating and configuring data-entry set-ups.
-* Preparing supporting documentation, including design and configuration documents, acceptance criteria and automated-report requirements.
-* Drafting corresponding SOPs and work instructions.
-* Performing manual data entry and structured migration of historical data.
-* Support the existing Excel-based data-management process by extracting and transcribing relevant data from approved source systems.
-* Develop dashboards, for example in Power BI, for cleaning samples and media/buffer preparation data.
-* Increase the use and value of Seeq by automating capsules, standardizing analyses and developing reusable monitoring tools.
-
-**What we are looking for:**
-
-* Currently enrolled in data science, engineering, biotechnology, pharmaceutical sciences or a related discipline.
-* Working knowledge of SQL is required; experience with Excel, Power BI and data visualization is strongly preferred.
-* Interest in biopharmaceutical manufacturing, automation workflows, big data and large language models.
-* Strong written English s",2026-12-21
-False,False,inconnu,Stage Ingénieur IA / Data Science (H/F),Busch Vacuum Solutions,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-19,linkedin,https://www.linkedin.com/jobs/view/4503354914,"data intern | Annecy, France",,2026-12-21
-False,False,probable,"Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",Meta,"Zürich, ZH, Switzerland",2026-12-19,indeed,https://ch.indeed.com/viewjob?jk=6f5bea1d4b74cc9f,data science intern | Switzerland,"Meta Reality Labs is building next-generation wearable computing platforms - spanning wrist-worn wearables & AI glasses - that understand human physiology, behavior, and physical state to deliver personalized, in-the-moment health and wellness experiences through Muse.Today, continuous physiological sensing in consumer wearables is overwhelmingly wrist-centric. Years of research and large-scale datasets have enabled high-accuracy wrist models and biosignal foundation models for heart rate, heart rate variability (HRV), sleep staging, stress, respiration, cardiovascular wellness, and activity recognition. AI glasses, however, represent a fundamentally different sensing frontier: they are worn episodically during active daytime life, operate under strict battery and thermal budgets, and observe the body through very different sensing physics — such as inward-facing eye-tracking cameras, head-mounted IMUs, microphones, egocentric cameras, and ambient sensors.This internship investigates a fundamental open question in multimodal AI and computational physiology: how can we learn form-factor-agnostic representations of human physiological state that bridge fundamentally different sensing physics, anatomical sites, and observability regimes — enabling physiological understanding learned from continuous wrist sensing to transfer to episodic, multimodal eyewear sensing?You will join the XR Health & Human Understanding research team to investigate cross-form-factor physiological representation learning, cross-modal knowledge transfer, and multimodal sensing across wrist and eyewear platforms. A core focus is understanding how large-scale wrist physiological priors and pretrained biosignal foundation models can supervise, align, or distill into glasses-native modalities using minimal paired data, while characterizing which health capabilities transfer directly, which require new proxies under episodic daytime wear, and which uniquely benefit from head-worn sensing.We welcome c",2026-12-21
-False,False,probable,"2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",Amazon.com,"Zürich, ZH, Switzerland",2026-12-18,indeed,https://ch.indeed.com/viewjob?jk=8bd9c4db68733471,data science intern | Switzerland,"**DESCRIPTION**
----------------
-
-Join the next revolution in robotics at Amazon's Frontier AI & Robotics team, where you'll work alongside world-renowned AI pioneers to push the boundaries of what's possible in robotic intelligence.
+True,True,inconnu,Internship | Data & Reporting Analyst,SportsMed Physical Therapy,"Glen Rock, NJ, USA",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504082954,data intern sports | United States,,2026-12-22
+True,False,inconnu,Performance Analytics and E-Commerce Intern,InterSoccer,"Nyon, Vaud, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505157964,data science intern | Switzerland,,2026-12-22
+True,False,probable,Internship in Real World Data Insights (6 months in Basel),Roche,"Basel, Basel, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505112368,data science intern | Switzerland,,2026-12-22
+True,False,probable,"Praktikant/in AI & Business Development (m/w/d), 100%, befristet auf 6-12 Monate",Mercedes-Benz Switzerland,"Schlieren, Zurich, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504440534,data science intern | Switzerland,,2026-12-22
+True,False,probable,Internship in Data Science,Roche,"Basel, BS, Switzerland",2026-12-21,indeed,https://ch.indeed.com/viewjob?jk=4b35f5f928c28c5f,data science intern | Switzerland,"Bei Roche kannst du ganz du selbst sein und wirst für deine einzigartigen Qualitäten geschätzt. Unsere Kultur fördert persönlichen Ausdruck, offenen Dialog und echte Verbindungen. Hier wirst du für das, was du bist, wertgeschätzt, akzeptiert und respektiert. Dies schafft ein Umfeld, in dem du sowohl persönlich als auch beruflich wachsen kannst. Gemeinsam wollen wir Krankheiten vorbeugen, stoppen und heilen und sicherstellen, dass jeder Zugang zur Gesundheitsversorgung hat – heute und in Zukunft. Werde Teil von Roche, wo jede Stimme zählt.
   
   
-Completing an Applied Science internship, you'll be at the forefront of developing breakthrough foundation models that enable robots to perceive, understand, and interact with the world in unprecedented ways. You'll drive independent research initiatives in areas such as perception, manipulation, science understanding, locomotion, manipulation, sim2real transfer, multi-modal foundation models and multi-task robot learning, designing novel frameworks that bridge the gap between state-of-the-art research and real-world deployment at Amazon scale.  
+Die Position
   
-In this role, you'll balance innovative technical exploration with practical implementation, collaborating with platform teams to ensure your models and algorithms perform robustly in dynamic real-world environments. You'll have access to Amazon's vast computational resources, enabling you to tackle ambitious problems in areas like very large multi-modal robotic foundation models and efficient, promptable model architectures that can scale across diverse robotic applications.  
   
-Check out the details below including the job responsibilities, team details, and basic qualifications before submitting your application.  
+The ‘Site Network Basel/Kaiseraugst’ organization, part of the global function ‘Corporate Strategy, Sustainability& Sites,’ provides the infrastructure for the entire site and develops it continuously and innovatively. We work with all stakeholders along the value chain, from early research to patient care. With us, you can look forward to a modern organizational model in which you can contribute your talents to meaningful work driven by your responsibility. We guarantee creative freedom and freedom of choice in our organization without traditional superiors and hierarchies.
   
-You can find more information about the Amazon Science community as well as interview preparation tips via the links below;  
   
-
-* https://www.amazon.science/
-* https://amazon.jobs/content/en/career-programs/university/science
-* https://amazon.jobs/content/en/how-we-hire/university-roles/applied-science
-
+The Opportunity
   
-Key job responsibilities  
-As an Applied Science Intern you will;  
   
-Drive independent research initiatives across the robotics stack, including robotics foundation models, focusing on breakthrough approaches in perception, and manipulation, for example open-voca",2026-12-21
-False,False,probable,"2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",RIVR,"Zurich, Zurich, Switzerland",2026-12-18,linkedin,https://www.linkedin.com/jobs/view/4504144539,data engineer intern | Switzerland,,2026-12-21
+We as the “Data Strategy and Analytics (DSA)” circle are looking for an intern in Data Sciences as of February or March 2026 for a 6-12 months period. We are a full-stack development team, part of the so-called ‘Digital& Data Solutions’ cluster: We design and operate sustainable solutions in our partners' value chains and make a decisive contribution to the success of our research, development, and production location in Basel and Kaiseraugst. In our team, we are passionate about data and analytics and aspire to be at the forefront of data-driven decision-making. We specialize in designing and developing analytics products that operate in different core business organizations. We master the span from creating intuitive dashboards and reports to developing complex machine-learning models. We are committed to t",2026-12-22
+False,True,inconnu,Data Project Management Intern,Richemont,"Meyrin, Geneva, Switzerland",2026-12-20,linkedin,https://www.linkedin.com/jobs/view/4470356921,data engineer intern | Switzerland,,2026-12-22
+False,False,inconnu,Stage Ingénieur R&D Réconciliation des données F/H,Waga Energy,"Eybens, Auvergne-Rhône-Alpes, France",2026-12-21,linkedin,https://www.linkedin.com/jobs/view/4504801258,"stage data | Chambéry, France",,2026-12-22
+False,False,probable,"2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",Amazon Science,"Zurich, Zurich, Switzerland",2026-12-21,linkedin,https://www.linkedin.com/jobs/view/4503131387,data science intern | Switzerland,,2026-12-22
+False,False,probable,Quant & Analytics Intern   -   Financial Services Risk Consulting,EY,"Zurich, Zurich, Switzerland",2026-12-20,linkedin,https://www.linkedin.com/jobs/view/4442626669,data science intern | Switzerland,,2026-12-22
+False,False,probable,"Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",Meta,"Zurich, Zurich, Switzerland",2026-12-19,linkedin,https://www.linkedin.com/jobs/view/4502806047,data science intern | Switzerland,,2026-12-22
