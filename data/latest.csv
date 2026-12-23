@@ -1,9 +1,69 @@
 nouveau,secteur_prioritaire,allemand_requis,title,company,location,date_posted,site,job_url,recherche,description,date_fichier
-True,True,inconnu,Internship | Data & Reporting Analyst,SportsMed Physical Therapy,"Glen Rock, NJ, USA",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504082954,data intern sports | United States,,2026-12-22
-True,False,inconnu,Performance Analytics and E-Commerce Intern,InterSoccer,"Nyon, Vaud, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505157964,data science intern | Switzerland,,2026-12-22
-True,False,probable,Internship in Real World Data Insights (6 months in Basel),Roche,"Basel, Basel, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505112368,data science intern | Switzerland,,2026-12-22
-True,False,probable,"Praktikant/in AI & Business Development (m/w/d), 100%, befristet auf 6-12 Monate",Mercedes-Benz Switzerland,"Schlieren, Zurich, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504440534,data science intern | Switzerland,,2026-12-22
-True,False,probable,Internship in Data Science,Roche,"Basel, BS, Switzerland",2026-12-21,indeed,https://ch.indeed.com/viewjob?jk=4b35f5f928c28c5f,data science intern | Switzerland,"Bei Roche kannst du ganz du selbst sein und wirst für deine einzigartigen Qualitäten geschätzt. Unsere Kultur fördert persönlichen Ausdruck, offenen Dialog und echte Verbindungen. Hier wirst du für das, was du bist, wertgeschätzt, akzeptiert und respektiert. Dies schafft ein Umfeld, in dem du sowohl persönlich als auch beruflich wachsen kannst. Gemeinsam wollen wir Krankheiten vorbeugen, stoppen und heilen und sicherstellen, dass jeder Zugang zur Gesundheitsversorgung hat – heute und in Zukunft. Werde Teil von Roche, wo jede Stimme zählt.
+True,True,non,Sports Analytics & Film Internship - Summer 2027,Minnesota Wind Chill,"Saint Paul, MN, USA",2026-12-23,indeed,https://www.indeed.com/viewjob?jk=b136e1c0595cd89b,data intern sports | United States,"The Minnesota Wind Chill are seeking a detail-oriented and motivated Sports Analytics & Film Intern to support our coaching staff by analyzing game data, filming practices and organizing game film. This hands-on internship offers the chance to contribute directly to a professional ultimate frisbee team’s game preparation.
+
+**Responsibilities:**
+
+* Work with the coaching staff on data analytics projects that identify useful trends and help the team prepare for upcoming games.
+* Organize Wind Chill and opponent game film for players and coaches to use in game preparation.
+* Attend Tuesday evening team practices to film drills and scrimmages using a provided drone.
+* Assist with ticketing, merchandise sales and in-game activations at home games.
+* Arrive approximately 3 hours before home games to help with venue preparation.
+* Assist with other team activities as needed.
+* Potentially assist at UFA Championship Weekend, hosted by the Wind Chill at TCO Stadium in Eagan, MN on August 27–28, 2027.
+
+**Qualifications:**
+
+* College student or recent college graduate preferred.
+* Proficiency and experience in data analytics.
+* Strong attention to detail, with excellent communication and teamwork skills.
+* Experience with filming, video editing or drones is a plus, but not required.
+* Interest in ultimate frisbee or a career in sports is a plus.
+
+**Requirements:**
+
+* Must have reliable transportation.
+* Must live in or be able to reliably commute to Minneapolis/St. Paul for team activities.
+* Expected to work all home games at Sea Foam Stadium (May–August 2027), with exceptions for a limited number of pre-approved conflicts.
+
+**Benefits:**
+
+* Free staff shirt.
+* Stipend payment for each game.
+* Flexible hours to accommodate your academic schedule.
+
+**Timeframe:** March 2027 - August 2027.  
+**Hours:** Approximately 10-15 hours per week, including all home games.
+
+**2027 Home Game Schedule:**
+
+* The season consists of 6 home games, with a potential 7th home playoff game, betwee",2026-12-23
+True,False,non,R&D Engineering Intern: Optical Characterization & Data Science W/M,Renaissance Fusion,"Grenoble, ARA, France",2026-12-23,indeed,https://fr.indeed.com/viewjob?jk=6d0194c701ca61f2,"data intern | Chambéry, France","Renaissance Fusion is developing manufacturing technologies for high-temperature superconducting (HTS) coated conductors. Accurate thickness control of thin-film layers is essential to ensure coating quality, uniformity, and reproducibility. Conventional thickness measurement techniques can be time-consuming and unsuitable for rapid monitoring during industrial production. Optical methods, particularly colorimetric analysis, offer a promising, rapid, low-cost, and non-destructive alternative. This internship will focus on developing and validating a correlation between optical properties and thin-film thickness, with the aim of establishing a practical thickness estimation method suitable for future integration into an industrial roll-to-roll production line.
+
+**Internship objective**
+
+The main objective of this internship is to develop and validate a methodology for estimating thin-film thickness from colorimetric measurements.
+
+The project will initially focus on Al₂O₃ and Y₂O₃ layers deposited on Hastelloy substrates, with potential extension to other layers of the HTS architecture, including IBAD-MgO, Epi-MgO, and LMO.
+
+We are looking for a Final-year engineering student or M2 in Materials Science/Applied Physics/Optical Engineering/Data Science. Interest in thin-film characterization, optical measurement techniques, statistical analysis and predictive modelling.
+
+**Internship start date February/March for a 6 month duration.**
+
+**Your main responsibilities**
+
+* Review optical principles and thickness measurement techniques relevant to thin-film characterization.
+* Evaluate the capabilities and limitations of the available Konica Minolta colorimetric equipment; establish measurement protocols to ensure repeatability and reproducibility.
+* Develop experimental matrices to systematically vary the thicknesses of individual HTS layers and conduct colorimetric measurements before and after each deposition.
+* Establish reference film thicknesses using appropriate char",2026-12-23
+True,False,inconnu,Stage - Déploiement IA et migration informatique H/F,Air Liquide,"Échirolles, Auvergne-Rhône-Alpes, France",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4496783591,"data intern | Chambéry, France",,2026-12-23
+True,False,inconnu,Stage Développement d'une plateforme de perception multimodale Camera/RADAR avec IA-Grenoble- H/F,CEA,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504462960,"data intern | Chambéry, France",,2026-12-23
+True,False,probable,Praktikant:in AI & Innovation (70 - 100%),Momentum® Collaboration,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4505417222,data engineer intern | Switzerland,,2026-12-23
+True,False,probable,Intern Software Development AI (6 Monate),Bühler Group,"Uzwil, St Gallen, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504682531,data engineer intern | Switzerland,,2026-12-23
+True,False,probable,Intern - Computational & Applied AI,Roche,"Basel, Basel, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505431479,data engineer intern | Switzerland,,2026-12-23
+False,False,inconnu,Stage Ingénieur R&D Réconciliation des données F/H,Waga Energy,"Eybens, Auvergne-Rhône-Alpes, France",2026-12-21,linkedin,https://www.linkedin.com/jobs/view/4504801258,"data intern | Chambéry, France",,2026-12-23
+False,False,probable,"Praktikant/in AI & Business Development (m/w/d), 100%, befristet auf 6-12 Monate",Mercedes-Benz Switzerland,"Schlieren, Zurich, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504440534,data engineer intern | Switzerland,,2026-12-23
+False,False,probable,Internship in Real World Data Insights (6 months in Basel),Roche,"Basel, Basel, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505112368,machine learning intern | Switzerland,,2026-12-23
+False,False,probable,Internship in Data Science,Roche,"Basel, BS, Switzerland",2026-12-21,indeed,https://ch.indeed.com/viewjob?jk=4b35f5f928c28c5f,data science intern | Switzerland,"Bei Roche kannst du ganz du selbst sein und wirst für deine einzigartigen Qualitäten geschätzt. Unsere Kultur fördert persönlichen Ausdruck, offenen Dialog und echte Verbindungen. Hier wirst du für das, was du bist, wertgeschätzt, akzeptiert und respektiert. Dies schafft ein Umfeld, in dem du sowohl persönlich als auch beruflich wachsen kannst. Gemeinsam wollen wir Krankheiten vorbeugen, stoppen und heilen und sicherstellen, dass jeder Zugang zur Gesundheitsversorgung hat – heute und in Zukunft. Werde Teil von Roche, wo jede Stimme zählt.
   
   
 Die Position
@@ -15,9 +75,6 @@ The ‘Site Network Basel/Kaiseraugst’ organization, part of the global functi
 The Opportunity
   
   
-We as the “Data Strategy and Analytics (DSA)” circle are looking for an intern in Data Sciences as of February or March 2026 for a 6-12 months period. We are a full-stack development team, part of the so-called ‘Digital& Data Solutions’ cluster: We design and operate sustainable solutions in our partners' value chains and make a decisive contribution to the success of our research, development, and production location in Basel and Kaiseraugst. In our team, we are passionate about data and analytics and aspire to be at the forefront of data-driven decision-making. We specialize in designing and developing analytics products that operate in different core business organizations. We master the span from creating intuitive dashboards and reports to developing complex machine-learning models. We are committed to t",2026-12-22
-False,True,inconnu,Data Project Management Intern,Richemont,"Meyrin, Geneva, Switzerland",2026-12-20,linkedin,https://www.linkedin.com/jobs/view/4470356921,data engineer intern | Switzerland,,2026-12-22
-False,False,inconnu,Stage Ingénieur R&D Réconciliation des données F/H,Waga Energy,"Eybens, Auvergne-Rhône-Alpes, France",2026-12-21,linkedin,https://www.linkedin.com/jobs/view/4504801258,"stage data | Chambéry, France",,2026-12-22
-False,False,probable,"2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",Amazon Science,"Zurich, Zurich, Switzerland",2026-12-21,linkedin,https://www.linkedin.com/jobs/view/4503131387,data science intern | Switzerland,,2026-12-22
-False,False,probable,Quant & Analytics Intern   -   Financial Services Risk Consulting,EY,"Zurich, Zurich, Switzerland",2026-12-20,linkedin,https://www.linkedin.com/jobs/view/4442626669,data science intern | Switzerland,,2026-12-22
-False,False,probable,"Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",Meta,"Zurich, Zurich, Switzerland",2026-12-19,linkedin,https://www.linkedin.com/jobs/view/4502806047,data science intern | Switzerland,,2026-12-22
+We as the “Data Strategy and Analytics (DSA)” circle are looking for an intern in Data Sciences as of February or March 2026 for a 6-12 months period. We are a full-stack development team, part of the so-called ‘Digital& Data Solutions’ cluster: We design and operate sustainable solutions in our partners' value chains and make a decisive contribution to the success of our research, development, and production location in Basel and Kaiseraugst. In our team, we are passionate about data and analytics and aspire to be at the forefront of data-driven decision-making. We specialize in designing and developing analytics products that operate in different core business organizations. We master the span from creating intuitive dashboards and reports to developing complex machine-learning models. We are committed to t",2026-12-23
+False,False,probable,"2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",Amazon Science,"Zurich, Zurich, Switzerland",2026-12-21,linkedin,https://www.linkedin.com/jobs/view/4503131387,data engineer intern | Switzerland,,2026-12-23
+False,False,probable,Quant & Analytics Intern   -   Financial Services Risk Consulting,EY,"Zurich, Zurich, Switzerland",2026-12-20,linkedin,https://www.linkedin.com/jobs/view/4442626669,data engineer intern | Switzerland,,2026-12-23
