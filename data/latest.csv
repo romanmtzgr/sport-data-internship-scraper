@@ -1,36 +1,7 @@
 nouveau,secteur_prioritaire,allemand_requis,title,company,location,date_posted,site,job_url,recherche,description,date_fichier
-True,False,non,Alternance BUT SD - Assistante/Assistant DATA F/H,Groupe Talents Handicap,"Grenoble, ARA, France",2026-12-24,indeed,https://fr.indeed.com/viewjob?jk=ccc0945791bfb803,"stage data | Chambéry, France","*En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.*
-
-*L'entreprise* ***EDF*** *recherche actuellement des profils :*
-
-  
-
-Le groupe EDF est l'un des premiers électriciens mondiaux, à la pointe de l'innovation technologique. Le respect de la personne et celui de l'environnement, l'intégrité, la solidarité sont au cœur de nos actions. Face à l’urgence climatique, notre rôle est d’inventer un modèle énergétique qui respecte notre planète.
-
-Nous voulons construire un monde où il sera possible de produire une électricité neutre en CO2, grâce au nucléaire et aux énergies renouvelables, conciliant préservation de la planète, bien-être et développement, grâce à l’électricité et à des solutions et services innovants.
-
-\n\n
-
-**Et si vos compétences en DATA contribuaient à la performance d'une centrale nucléaire ? Exprimez votre potentiel au sein d’un groupe engagé pour un avenir durable.**
-
-**Rejoignez la Centrale Nucléaire de Saint Alban située à mi chemin entre Lyon et Valence (possibilité de logement).**
-
-Vous intégrez la section Système d'Information et Documentation (18 personnes) qui assure la maintenance et la disponibilité de notre SI, assiste les utilisateurs et développe des applications locales.
-
-**Vos missions ?**
-
-* Extraire et exploiter des données à l'aide d'outils comme SAP-BI, SQL et Power BI
-* Construire des analyses et des tableaux de bord sous Excel pour faciliter le suivi des activités et la prise de décision
-* Participer au pilotage de la feuille de route du site dédiée à la qualité des données
-* Contribuer à l'utilisation et à l'amélioration de notre outil de gestion de maintenance EAM (SI coeur)
-* Faciliter l'accès aux données et leur exploitation par les différents métiers de la centrale
-* Collaborer avec notre pôle de développement informatique local
-
-**",2026-12-24
-True,False,inconnu,STAGE - Traitement de données & automatisation pour les metasurfaces  - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4497809741,"data intern | Annecy, France",,2026-12-24
-True,False,inconnu,Internship in Quality Team - AI Projects - All Genders,Merck Healthcare,"Corsier, Vaud, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4496751988,data science intern | Switzerland,,2026-12-24
-True,False,inconnu,Alternance-Data Scientist H/F,TotalEnergies,"La Tour-du-Pin, Auvergne-Rhône-Alpes, France",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4505987111,"data intern | Annecy, France",,2026-12-24
-True,False,probable,Internship: AI-Driven Product Analytics & Observability,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504927840,data science intern | Switzerland,,2026-12-24
+True,False,inconnu,"Internship: Agentic AI, Digital Transformation & Digital Sovereignty (m/f/d)",Universität St.Gallen (HSG),Switzerland,2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4506315523,machine learning intern | Switzerland,,2026-12-25
+True,False,inconnu,Ingénieure / Ingénieur tests technico-fonctionnels IA - STAGE 1 1,Sogeti,"Montbonnot-Saint-Martin, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4497877064,"stage data | Annecy, France",,2026-12-25
+True,False,inconnu,Stagiaire Innovation Digitale & IA,Equans France,"Saint-Priest, Auvergne-Rhône-Alpes, France",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504686858,"data intern | Chambéry, France",,2026-12-25
 False,True,non,Sports Analytics & Film Internship - Summer 2027,Minnesota Wind Chill,"Saint Paul, MN, USA",2026-12-23,indeed,https://www.indeed.com/viewjob?jk=b136e1c0595cd89b,data intern sports | United States,"The Minnesota Wind Chill are seeking a detail-oriented and motivated Sports Analytics & Film Intern to support our coaching staff by analyzing game data, filming practices and organizing game film. This hands-on internship offers the chance to contribute directly to a professional ultimate frisbee team’s game preparation.
 
 **Responsibilities:**
@@ -68,7 +39,35 @@ False,True,non,Sports Analytics & Film Internship - Summer 2027,Minnesota Wind C
 
 **2027 Home Game Schedule:**
 
-* The season consists of 6 home games, with a potential 7th home playoff game, betwee",2026-12-24
+* The season consists of 6 home games, with a potential 7th home playoff game, betwee",2026-12-25
+False,False,non,Alternance BUT SD - Assistante/Assistant DATA F/H,Groupe Talents Handicap,"Grenoble, ARA, France",2026-12-24,indeed,https://fr.indeed.com/viewjob?jk=ccc0945791bfb803,"stage data | Chambéry, France","*En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.*
+
+*L'entreprise* ***EDF*** *recherche actuellement des profils :*
+
+  
+
+Le groupe EDF est l'un des premiers électriciens mondiaux, à la pointe de l'innovation technologique. Le respect de la personne et celui de l'environnement, l'intégrité, la solidarité sont au cœur de nos actions. Face à l’urgence climatique, notre rôle est d’inventer un modèle énergétique qui respecte notre planète.
+
+Nous voulons construire un monde où il sera possible de produire une électricité neutre en CO2, grâce au nucléaire et aux énergies renouvelables, conciliant préservation de la planète, bien-être et développement, grâce à l’électricité et à des solutions et services innovants.
+
+\n\n
+
+**Et si vos compétences en DATA contribuaient à la performance d'une centrale nucléaire ? Exprimez votre potentiel au sein d’un groupe engagé pour un avenir durable.**
+
+**Rejoignez la Centrale Nucléaire de Saint Alban située à mi chemin entre Lyon et Valence (possibilité de logement).**
+
+Vous intégrez la section Système d'Information et Documentation (18 personnes) qui assure la maintenance et la disponibilité de notre SI, assiste les utilisateurs et développe des applications locales.
+
+**Vos missions ?**
+
+* Extraire et exploiter des données à l'aide d'outils comme SAP-BI, SQL et Power BI
+* Construire des analyses et des tableaux de bord sous Excel pour faciliter le suivi des activités et la prise de décision
+* Participer au pilotage de la feuille de route du site dédiée à la qualité des données
+* Contribuer à l'utilisation et à l'amélioration de notre outil de gestion de maintenance EAM (SI coeur)
+* Faciliter l'accès aux données et leur exploitation par les différents métiers de la centrale
+* Collaborer avec notre pôle de développement informatique local
+
+**",2026-12-25
 False,False,non,R&D Engineering Intern: Optical Characterization & Data Science W/M,Renaissance Fusion,"Grenoble, ARA, France",2026-12-23,indeed,https://fr.indeed.com/viewjob?jk=6d0194c701ca61f2,"data intern | Chambéry, France","Renaissance Fusion is developing manufacturing technologies for high-temperature superconducting (HTS) coated conductors. Accurate thickness control of thin-film layers is essential to ensure coating quality, uniformity, and reproducibility. Conventional thickness measurement techniques can be time-consuming and unsuitable for rapid monitoring during industrial production. Optical methods, particularly colorimetric analysis, offer a promising, rapid, low-cost, and non-destructive alternative. This internship will focus on developing and validating a correlation between optical properties and thin-film thickness, with the aim of establishing a practical thickness estimation method suitable for future integration into an industrial roll-to-roll production line.
 
 **Internship objective**
@@ -86,28 +85,18 @@ We are looking for a Final-year engineering student or M2 in Materials Science/A
 * Review optical principles and thickness measurement techniques relevant to thin-film characterization.
 * Evaluate the capabilities and limitations of the available Konica Minolta colorimetric equipment; establish measurement protocols to ensure repeatability and reproducibility.
 * Develop experimental matrices to systematically vary the thicknesses of individual HTS layers and conduct colorimetric measurements before and after each deposition.
-* Establish reference film thicknesses using appropriate char",2026-12-24
-False,False,inconnu,Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy,Sopra Steria,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4502641480,"data intern | Annecy, France",,2026-12-24
-False,False,inconnu,Data Science Intern,Plymouth Rock Assurance,Greater Boston,2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504938182,data science intern outdoor | United States,,2026-12-24
-False,False,inconnu,Stage Développement d'une plateforme de perception multimodale Camera/RADAR avec IA-Grenoble- H/F,CEA,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504462960,"stage data | Chambéry, France",,2026-12-24
-False,False,probable,Werkstudent:in Data & AI Engineering,AXA Switzerland,"Winterthur, Zurich, Switzerland",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4502697828,data engineer intern | Switzerland,,2026-12-24
-False,False,probable,Internship: AI-Powered Technology Radar,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504937505,data science intern | Switzerland,,2026-12-24
-False,False,probable,Praktikant:in AI & Innovation (70 - 100%),Momentum® Collaboration,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4505417222,data science intern | Switzerland,,2026-12-24
-False,False,probable,Intern Software Development AI (6 Monate),Bühler Group,"Uzwil, St Gallen, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504682531,data science intern | Switzerland,,2026-12-24
-False,False,probable,AI Internship: Legacy Code Modernization,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504935623,machine learning intern | Switzerland,,2026-12-24
-False,False,probable,Intern - Computational & Applied AI,Roche,"Basel, Basel, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505423781,data science intern | Switzerland,,2026-12-24
-False,False,probable,Internship in Real World Data Insights (6 months in Basel),Roche,"Basel, Basel, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505112368,data science intern | Switzerland,,2026-12-24
-False,False,probable,"Praktikant/in AI & Business Development (m/w/d), 100%, befristet auf 6-12 Monate",Mercedes-Benz Switzerland,"Schlieren, Zurich, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504440534,data science intern | Switzerland,,2026-12-24
-False,False,probable,Internship in Data Science,Roche,"Basel, BS, Switzerland",2026-12-21,indeed,https://ch.indeed.com/viewjob?jk=4b35f5f928c28c5f,data science intern | Switzerland,"Bei Roche kannst du ganz du selbst sein und wirst für deine einzigartigen Qualitäten geschätzt. Unsere Kultur fördert persönlichen Ausdruck, offenen Dialog und echte Verbindungen. Hier wirst du für das, was du bist, wertgeschätzt, akzeptiert und respektiert. Dies schafft ein Umfeld, in dem du sowohl persönlich als auch beruflich wachsen kannst. Gemeinsam wollen wir Krankheiten vorbeugen, stoppen und heilen und sicherstellen, dass jeder Zugang zur Gesundheitsversorgung hat – heute und in Zukunft. Werde Teil von Roche, wo jede Stimme zählt.
-  
-  
-Die Position
-  
-  
-The ‘Site Network Basel/Kaiseraugst’ organization, part of the global function ‘Corporate Strategy, Sustainability& Sites,’ provides the infrastructure for the entire site and develops it continuously and innovatively. We work with all stakeholders along the value chain, from early research to patient care. With us, you can look forward to a modern organizational model in which you can contribute your talents to meaningful work driven by your responsibility. We guarantee creative freedom and freedom of choice in our organization without traditional superiors and hierarchies.
-  
-  
-The Opportunity
-  
-  
-We as the “Data Strategy and Analytics (DSA)” circle are looking for an intern in Data Sciences as of February or March 2026 for a 6-12 months period. We are a full-stack development team, part of the so-called ‘Digital& Data Solutions’ cluster: We design and operate sustainable solutions in our partners' value chains and make a decisive contribution to the success of our research, development, and production location in Basel and Kaiseraugst. In our team, we are passionate about data and analytics and aspire to be at the forefront of data-driven decision-making. We specialize in designing and developing analytics products that operate in different core business organizations. We master the span from creating intuitive dashboards and reports to developing complex machine-learning models. We are committed to t",2026-12-24
+* Establish reference film thicknesses using appropriate char",2026-12-25
+False,False,inconnu,Global Product Supply Finance & Data Analytics Intern,Santen,"Geneva, Geneva, Switzerland",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4502934003,data science intern | Switzerland,,2026-12-25
+False,False,inconnu,STAGE - Traitement de données & automatisation pour les metasurfaces  - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4497809741,"stage data | Annecy, France",,2026-12-25
+False,False,inconnu,Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy,Sopra Steria,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4502641480,"stage data | Annecy, France",,2026-12-25
+False,False,inconnu,Internship in Quality Team - AI Projects - All Genders,Merck Healthcare,"Corsier, Vaud, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4496751988,data science intern | Switzerland,,2026-12-25
+False,False,inconnu,Alternance-Data Scientist H/F,TotalEnergies,"La Tour-du-Pin, Auvergne-Rhône-Alpes, France",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4505987111,"stage data | Annecy, France",,2026-12-25
+False,False,inconnu,Stage - Déploiement IA et migration informatique H/F,Air Liquide,"Échirolles, Auvergne-Rhône-Alpes, France",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4496783591,"data intern | Chambéry, France",,2026-12-25
+False,False,inconnu,Stage Développement d'une plateforme de perception multimodale Camera/RADAR avec IA-Grenoble- H/F,CEA,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4504462960,"stage data | Chambéry, France",,2026-12-25
+False,False,probable,Werkstudent:in Data & AI Engineering,AXA Switzerland,"Winterthur, Zurich, Switzerland",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4502697828,stage data scientist | Switzerland,,2026-12-25
+False,False,probable,Internship: AI-Driven Product Analytics & Observability,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504927840,data science intern | Switzerland,,2026-12-25
+False,False,probable,Internship: AI-Powered Technology Radar,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504937505,data science intern | Switzerland,,2026-12-25
+False,False,probable,Praktikant:in AI & Innovation (70 - 100%),Momentum® Collaboration,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4505417222,data science intern | Switzerland,,2026-12-25
+False,False,probable,AI Internship: Legacy Code Modernization,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504935623,machine learning intern | Switzerland,,2026-12-25
+False,False,probable,Intern Software Development AI (6 Monate),Bühler Group,"Uzwil, St Gallen, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504682531,machine learning intern | Switzerland,,2026-12-25
+False,False,probable,Intern - Computational & Applied AI,Roche,"Basel, Basel, Switzerland",2026-12-22,linkedin,https://www.linkedin.com/jobs/view/4505423781,data science intern | Switzerland,,2026-12-25
