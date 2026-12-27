@@ -1,44 +1,13 @@
 nouveau,secteur_prioritaire,allemand_requis,title,company,location,date_posted,site,job_url,recherche,description,date_fichier
-True,False,inconnu,Intern – Forensic & Financial Crime Analytics & Technology – Geneva,Deloitte,"Geneva, Geneva, Switzerland",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4498214544,data engineer intern | Switzerland,,2026-12-26
-True,False,inconnu,Stage Ingénieur IA / Data Science (H/F),Pfeiffer Vacuum+Fab Solutions,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4482479955,"data intern | Annecy, France",,2026-12-26
-True,False,probable,Intern – Forensic & Financial Crime Analytics & Technology – Zurich,Deloitte,"Zurich, Zurich, Switzerland",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4498212964,data engineer intern | Switzerland,,2026-12-26
-False,False,non,Alternance BUT SD - Assistante/Assistant DATA F/H,Groupe Talents Handicap,"Grenoble, ARA, France",2026-12-24,indeed,https://fr.indeed.com/viewjob?jk=ccc0945791bfb803,"stage data | Chambéry, France","*En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums.*
-
-*L'entreprise* ***EDF*** *recherche actuellement des profils :*
-
-  
-
-Le groupe EDF est l'un des premiers électriciens mondiaux, à la pointe de l'innovation technologique. Le respect de la personne et celui de l'environnement, l'intégrité, la solidarité sont au cœur de nos actions. Face à l’urgence climatique, notre rôle est d’inventer un modèle énergétique qui respecte notre planète.
-
-Nous voulons construire un monde où il sera possible de produire une électricité neutre en CO2, grâce au nucléaire et aux énergies renouvelables, conciliant préservation de la planète, bien-être et développement, grâce à l’électricité et à des solutions et services innovants.
-
-\n\n
-
-**Et si vos compétences en DATA contribuaient à la performance d'une centrale nucléaire ? Exprimez votre potentiel au sein d’un groupe engagé pour un avenir durable.**
-
-**Rejoignez la Centrale Nucléaire de Saint Alban située à mi chemin entre Lyon et Valence (possibilité de logement).**
-
-Vous intégrez la section Système d'Information et Documentation (18 personnes) qui assure la maintenance et la disponibilité de notre SI, assiste les utilisateurs et développe des applications locales.
-
-**Vos missions ?**
-
-* Extraire et exploiter des données à l'aide d'outils comme SAP-BI, SQL et Power BI
-* Construire des analyses et des tableaux de bord sous Excel pour faciliter le suivi des activités et la prise de décision
-* Participer au pilotage de la feuille de route du site dédiée à la qualité des données
-* Contribuer à l'utilisation et à l'amélioration de notre outil de gestion de maintenance EAM (SI coeur)
-* Faciliter l'accès aux données et leur exploitation par les différents métiers de la centrale
-* Collaborer avec notre pôle de développement informatique local
-
-**",2026-12-26
-False,False,inconnu,Global Product Supply Finance & Data Analytics Intern,Santen,"Geneva, Geneva, Switzerland",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4502934003,data engineer intern | Switzerland,,2026-12-26
-False,False,inconnu,STAGE - Traitement de données & automatisation pour les metasurfaces  - F/H,STMicroelectronics France,"Crolles, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4497809741,"data intern | Annecy, France",,2026-12-26
-False,False,inconnu,Ingénieure / Ingénieur tests technico-fonctionnels IA - STAGE 1 1,Sogeti,"Montbonnot-Saint-Martin, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4497877064,"data intern | Annecy, France",,2026-12-26
-False,False,inconnu,Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy,Sopra Steria,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4502641480,"data intern | Annecy, France",,2026-12-26
-False,False,inconnu,Internship in Quality Team - AI Projects - All Genders,Merck Healthcare,"Corsier, Vaud, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4496751988,data engineer intern | Switzerland,,2026-12-26
-False,False,inconnu,Alternance-Data Scientist H/F,TotalEnergies,"La Tour-du-Pin, Auvergne-Rhône-Alpes, France",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4505987111,"data intern | Annecy, France",,2026-12-26
-False,False,inconnu,Stagiaire Innovation Digitale & IA,Equans France,"Saint-Priest, Auvergne-Rhône-Alpes, France",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504686858,"data intern | Chambéry, France",,2026-12-26
-False,False,probable,Werkstudent:in Data & AI Engineering,AXA Switzerland,"Winterthur, Zurich, Switzerland",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4502697828,data engineer intern | Switzerland,,2026-12-26
-False,False,probable,Internship: AI-Powered Technology Radar,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504937505,data engineer intern | Switzerland,,2026-12-26
-False,False,probable,Internship: AI-Driven Product Analytics & Observability,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504927840,data engineer intern | Switzerland,,2026-12-26
-False,False,probable,Intern Software Development AI (6 Monate),Bühler Group,"Uzwil, St Gallen, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504682531,data engineer intern | Switzerland,,2026-12-26
-False,False,probable,AI Internship: Legacy Code Modernization,ELCA Group,"Zurich, Zurich, Switzerland",2026-12-23,linkedin,https://www.linkedin.com/jobs/view/4504935623,machine learning intern | Switzerland,,2026-12-26
+True,True,inconnu,Sports Analytics & Film Intern (Elmhurst & West Suburbs),Chicago Union,"Elmhurst, IL, USA",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4504720214,data intern sports | United States,,2026-12-27
+True,False,inconnu,Stage Bac+5 – Développement d'une application de gestion des données scientifiques H/F,CEA,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4489276091,"data intern | Chambéry, France",,2026-12-27
+True,False,inconnu,STAGE - Génération automatisée de documentation technique assistée par l’IA - F/H,STMicroelectronics France,"Le Bourget-du-Lac, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4497811758,"data intern | Annecy, France",,2026-12-27
+True,False,inconnu,STAGE - Développement d’un Assistant IA - F/H,STMicroelectronics France,"Grenoble, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4498164066,"data intern | Chambéry, France",,2026-12-27
+False,False,inconnu,Agentic AI Intern,Nestlé,"Lausanne, Vaud, Switzerland",2026-12-27,linkedin,https://www.linkedin.com/jobs/view/4506646450,data engineer intern | Switzerland,,2026-12-27
+False,False,inconnu,Energy Data Portfolio Intern,TotalEnergies,"Geneva, Geneva, Switzerland",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4482859396,data engineer intern | Switzerland,,2026-12-27
+False,False,inconnu,Intern – Forensic & Financial Crime Analytics & Technology – Geneva,Deloitte,"Geneva, Geneva, Switzerland",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4498214544,data engineer intern | Switzerland,,2026-12-27
+False,False,inconnu,Global Product Supply Finance & Data Analytics Intern,Santen,"Geneva, Geneva, Switzerland",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4502934003,data engineer intern | Switzerland,,2026-12-27
+False,False,inconnu,Stage Ingénieur IA / Data Science (H/F),Pfeiffer Vacuum+Fab Solutions,"Annecy, Auvergne-Rhône-Alpes, France",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4482479955,"data intern | Annecy, France",,2026-12-27
+False,False,inconnu,Ingénieure / Ingénieur tests technico-fonctionnels IA - STAGE 1 1,Sogeti,"Montbonnot-Saint-Martin, Auvergne-Rhône-Alpes, France",2026-12-24,linkedin,https://www.linkedin.com/jobs/view/4497877064,"data intern | Annecy, France",,2026-12-27
+False,False,probable,2027 Internship – GWM Data Science – Zürich,UBS,"Zurich, Zurich, Switzerland",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4498556714,data engineer intern | Switzerland,,2026-12-27
+False,False,probable,Intern – Forensic & Financial Crime Analytics & Technology – Zurich,Deloitte,"Zurich, Zurich, Switzerland",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4498212964,data engineer intern | Switzerland,,2026-12-27
